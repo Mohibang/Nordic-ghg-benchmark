@@ -1,0 +1,65 @@
+[
+ {
+  "case": "Base case",
+  "min_2030": 1.97,
+  "orig_met": false,
+  "cur_npv": -14.6,
+  "cur_capex": 3384,
+  "cap_2040": 1.57,
+  "cap_met": false
+ },
+ {
+  "case": "Large projects online 2 years earlier",
+  "min_2030": 1.76,
+  "orig_met": true,
+  "cur_npv": -14.6,
+  "cur_capex": 3384,
+  "cap_2040": 1.57,
+  "cap_met": false
+ },
+ {
+  "case": "Large projects online 2 years later",
+  "min_2030": 2.32,
+  "orig_met": false,
+  "cur_npv": -14.6,
+  "cur_capex": 3384,
+  "cap_2040": 1.57,
+  "cap_met": false
+ },
+ {
+  "case": "Ramp rates -50%",
+  "min_2030": 2.195,
+  "orig_met": false,
+  "cur_npv": 169.9,
+  "cur_capex": 3544,
+  "cap_2040": 1.57,
+  "cap_met": false
+ },
+ {
+  "case": "Ramp rates +50%",
+  "min_2030": 1.82,
+  "orig_met": false,
+  "cur_npv": -34.1,
+  "cur_capex": 3384,
+  "cap_2040": 1.57,
+  "cap_met": false
+ },
+ {
+  "case": "Capex -30%",
+  "min_2030": 1.97,
+  "orig_met": false,
+  "cur_npv": -128.1,
+  "cur_capex": 2394,
+  "cap_2040": 1.57,
+  "cap_met": false
+ },
+ {
+  "case": "Capex +30%",
+  "min_2030": 1.97,
+  "orig_met": false,
+  "cur_npv": 98.4,
+  "cur_capex": 4399,
+  "cap_2040": 1.57,
+  "cap_met": false
+ }
+]

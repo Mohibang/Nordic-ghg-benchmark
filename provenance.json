@@ -1,0 +1,1610 @@
+[
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2023 Scope 1 (Mt CO2e)",
+  "value": 2.291,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2023 Scope 2 market-based (Mt CO2e)",
+  "value": 0.463,
+  "source": "Neste AR2025",
+  "page": "p36",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2023 Scope 2 location-based (Mt CO2e)",
+  "value": 0.503,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2023 Scope 3 (Mt CO2e)",
+  "value": 58.0,
+  "source": "Neste AR2025",
+  "page": "p112",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2024 Scope 1 (Mt CO2e)",
+  "value": 2.29,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 0.393,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.47,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2024 Scope 3 (Mt CO2e)",
+  "value": 56.49,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2025 Scope 1 (Mt CO2e)",
+  "value": 2.669,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.412,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.466,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: 2025 Scope 3 (Mt CO2e)",
+  "value": 51.59,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Largest Scope 3 category: Cat 11 Use of sold products 2025",
+  "value": 42.24,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Largest Scope 3 category: Cat 11 Use of sold products 2024",
+  "value": 45.07,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Intensity: Use-phase emission intensity of sold products (2023)",
+  "value": 58,
+  "source": "Neste AR2025",
+  "page": "p112",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Intensity: Use-phase emission intensity of sold products (2024)",
+  "value": 54,
+  "source": "Neste AR2025",
+  "page": "p18",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Intensity: Use-phase emission intensity of sold products (2025)",
+  "value": 54,
+  "source": "Neste AR2025",
+  "page": "p18",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Intensity: Customer GHG reduction claimed by Neste (not netted) (2023)",
+  "value": 11.0,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Intensity: Customer GHG reduction claimed by Neste (not netted) (2024)",
+  "value": 12.1,
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Intensity: Customer GHG reduction claimed by Neste (not netted) (2025)",
+  "value": 14.2,
+  "source": "Neste AR2025",
+  "page": "p110",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Neste: Biogenic CO2 2025 (Mt)",
+  "value": 0.467,
+  "source": "Neste AR2025",
+  "page": "p112",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2023 Scope 1 (Mt CO2e)",
+  "value": 1.636,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2023 Scope 2 market-based (Mt CO2e)",
+  "value": 0.045,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2023 Scope 2 location-based (Mt CO2e)",
+  "value": 0.057,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2023 Scope 3 (Mt CO2e)",
+  "value": 12.466,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2024 Scope 1 (Mt CO2e)",
+  "value": 1.351,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 0.0245,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.0467,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2024 Scope 3 (Mt CO2e)",
+  "value": 11.495,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2025 Scope 1 (Mt CO2e)",
+  "value": 0.758,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.131,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.179,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: 2025 Scope 3 (Mt CO2e)",
+  "value": 11.203,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Largest Scope 3 category: Cat 3 Fuel- and energy-related activities (mainly sold electricity) 2025",
+  "value": 9.27,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Largest Scope 3 category: Cat 3 Fuel- and energy-related activities (mainly sold electricity) 2024",
+  "value": 9.66,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Specific CO2, total energy production (2023)",
+  "value": 31,
+  "source": "Fortum Financials 2025",
+  "page": "p61",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Specific CO2, total energy production (2024)",
+  "value": 26,
+  "source": "Fortum Financials 2025",
+  "page": "p14",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Specific CO2, total energy production (2025)",
+  "value": 16,
+  "source": "Fortum Financials 2025",
+  "page": "p11",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Specific CO2, power generation (2023)",
+  "value": 16,
+  "source": "Fortum Financials 2025",
+  "page": "p11",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Specific CO2, power generation (2024)",
+  "value": 11,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Specific CO2, power generation (2025)",
+  "value": 8,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Share of power from renewables + nuclear (2023)",
+  "value": 98,
+  "source": "Fortum Financials 2025",
+  "page": "p63",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Share of power from renewables + nuclear (2024)",
+  "value": 99,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Fortum: Intensity: Share of power from renewables + nuclear (2025)",
+  "value": 99,
+  "source": "Fortum Financials 2025",
+  "page": "p62",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2024 Scope 1 (Mt CO2e)",
+  "value": 3.3,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 0.027,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.032,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2024 Scope 3 (Mt CO2e)",
+  "value": 21.3,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2025 Scope 1 (Mt CO2e)",
+  "value": 3.4,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.031,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.027,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: 2025 Scope 3 (Mt CO2e)",
+  "value": 19.8,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: Largest Scope 3 category: Cat 11 Use of sold products (mainly sold fossil gas) 2025",
+  "value": 11.4,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: Largest Scope 3 category: Cat 11 Use of sold products (mainly sold fossil gas) 2024",
+  "value": 10.6,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Vattenfall: Intensity: Scope 1-2 intensity (market-based) (2023)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: Intensity: Scope 1-2 intensity (market-based) (2024)",
+  "value": 33.7,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Vattenfall: Intensity: Scope 1-2 intensity (market-based) (2025)",
+  "value": "33.0",
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Vattenfall: Intensity: Scope 1 + Scope 3 sold electricity intensity (2023)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: Intensity: Scope 1 + Scope 3 sold electricity intensity (2024)",
+  "value": 66.6,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: Intensity: Scope 1 + Scope 3 sold electricity intensity (2025)",
+  "value": 48.3,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Vattenfall: Biogenic CO2 2025 (Mt)",
+  "value": 1.1,
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p93",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2023 Scope 1 (Mt CO2e)",
+  "value": 1.585,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2023 Scope 2 market-based (Mt CO2e)",
+  "value": 0.0007,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2023 Scope 2 location-based (Mt CO2e)",
+  "value": 0.093,
+  "source": "Ørsted AR2025",
+  "page": "p9",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Ørsted: 2023 Scope 3 (Mt CO2e)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2024 Scope 1 (Mt CO2e)",
+  "value": 0.733,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 0.0009,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.059,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2024 Scope 3 (Mt CO2e)",
+  "value": 7.406,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2025 Scope 1 (Mt CO2e)",
+  "value": 0.185,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.0007,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.053,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: 2025 Scope 3 (Mt CO2e)",
+  "value": 8.812,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: Largest Scope 3 category: Cat 11 Use of sold products (gas sales) 2025",
+  "value": 5.889,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: Largest Scope 3 category: Cat 11 Use of sold products (gas sales) 2024",
+  "value": 4.032,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Ørsted: Intensity: Scope 1-2 intensity (2023)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: Intensity: Scope 1-2 intensity (2024)",
+  "value": 16,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: Intensity: Scope 1-2 intensity (2025)",
+  "value": 4,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Ørsted: Intensity: Scope 1-3 intensity excl. cat 11 (2023)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: Intensity: Scope 1-3 intensity excl. cat 11 (2024)",
+  "value": 91,
+  "source": "Ørsted AR2025",
+  "page": "p6",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: Intensity: Scope 1-3 intensity excl. cat 11 (2025)",
+  "value": 69,
+  "source": "Ørsted AR2025",
+  "page": "p77",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Ørsted: Biogenic CO2 2025 (Mt)",
+  "value": 4.32,
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2024 Scope 1 (Mt CO2e)",
+  "value": 1.16,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 0.0011,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.151,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2024 Scope 3 (Mt CO2e)",
+  "value": 4.436,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2025 Scope 1 (Mt CO2e)",
+  "value": 1.179,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.0005,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.143,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: 2025 Scope 3 (Mt CO2e)",
+  "value": 4.839,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: Largest Scope 3 category: Cat 3 Fuel and energy related (electricity bought for resale) 2025",
+  "value": 2.207,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: Largest Scope 3 category: Cat 3 Fuel and energy related (electricity bought for resale) 2024",
+  "value": 2.782,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Statkraft: Intensity: Scope 1-2 intensity of power generation (2023)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: Intensity: Scope 1-2 intensity of power generation (2024)",
+  "value": 14.7,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: Intensity: Scope 1-2 intensity of power generation (2025)",
+  "value": 14.8,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Statkraft: Biogenic CO2 2025 (Mt)",
+  "value": 0.549,
+  "source": "Statkraft AR2025",
+  "page": "p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2024 Scope 1 (Mt CO2e)",
+  "value": 8.3,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 1.5,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.08,
+  "source": "Equinor AR2025",
+  "page": "p112",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2024 Scope 3 (Mt CO2e)",
+  "value": 278.9,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2025 Scope 1 (Mt CO2e)",
+  "value": 7.8,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 1.2,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.08,
+  "source": "Equinor AR2025",
+  "page": "p112",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: 2025 Scope 3 (Mt CO2e)",
+  "value": 287.6,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Largest Scope 3 category: Cat 11 Use of sold products 2025",
+  "value": 257.78,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Largest Scope 3 category: Cat 11 Use of sold products 2024",
+  "value": 251.4,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Net carbon intensity (S1-3 incl. cat 11) (2023)",
+  "value": 66.52,
+  "source": "Equinor AR2025",
+  "page": "p21",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Net carbon intensity (S1-3 incl. cat 11) (2024)",
+  "value": 65.8,
+  "source": "Equinor AR2025",
+  "page": "p187",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Net carbon intensity (S1-3 incl. cat 11) (2025)",
+  "value": 64.94,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Upstream CO2 intensity (operated) (2023)",
+  "value": 6.7,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Upstream CO2 intensity (operated) (2024)",
+  "value": 6.23,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Upstream CO2 intensity (operated) (2025)",
+  "value": 6.28,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Share of energy production from renewables (2023)",
+  "value": 0.4,
+  "source": "Equinor AR2025",
+  "page": "p112",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Share of energy production from renewables (2024)",
+  "value": 0.6,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Intensity: Share of energy production from renewables (2025)",
+  "value": 0.8,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Equinor: Biogenic CO2 2025 (Mt)",
+  "value": 0.02,
+  "source": "Equinor AR2025",
+  "page": "p113",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2024 Scope 1 (Mt CO2e)",
+  "value": 2.18,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 1.2,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 1.64,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2024 Scope 3 (Mt CO2e)",
+  "value": 8.17,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2025 Scope 1 (Mt CO2e)",
+  "value": 2.08,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.79,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 1.54,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: 2025 Scope 3 (Mt CO2e)",
+  "value": 7.68,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: Largest Scope 3 category: Cat 1 Purchased goods and services 2025",
+  "value": 2.92,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: Largest Scope 3 category: Cat 1 Purchased goods and services 2024",
+  "value": 2.97,
+  "source": "UPM AR2025",
+  "page": "p83",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "UPM: Intensity: Total GHG (market-based) per net revenue (2023)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: Intensity: Total GHG (market-based) per net revenue (2024)",
+  "value": 1120,
+  "source": "UPM AR2025",
+  "page": "p84",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: Intensity: Total GHG (market-based) per net revenue (2025)",
+  "value": 1090,
+  "source": "UPM AR2025",
+  "page": "p84",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "UPM: Biogenic CO2 2025 (Mt)",
+  "value": 12.14,
+  "source": "UPM AR2025",
+  "page": "p84",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2024 Scope 1 (Mt CO2e)",
+  "value": 1.33,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 0.06,
+  "source": "Stora Enso AR2025",
+  "page": "p101",
+  "status": "Found in source (E1 section)"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.45,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2024 Scope 3 (Mt CO2e)",
+  "value": 4.4,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2025 Scope 1 (Mt CO2e)",
+  "value": 1.14,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.05,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.47,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: 2025 Scope 3 (Mt CO2e)",
+  "value": 4.48,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: Largest Scope 3 category: Cat 10 Processing of sold products 2025",
+  "value": 1.84,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: Largest Scope 3 category: Cat 10 Processing of sold products 2024",
+  "value": 1.79,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel",
+  "item": "Stora Enso: Intensity: Total GHG (market-based) per net revenue (2023)",
+  "value": "n/a",
+  "source": "",
+  "page": "",
+  "status": "Not reported by the company; shown as n/a"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: Intensity: Total GHG (market-based) per net revenue (2024)",
+  "value": 636,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "Stora Enso: Intensity: Total GHG (market-based) per net revenue (2025)",
+  "value": 607,
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2023 Scope 1 (Mt CO2e)",
+  "value": 9.947,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2023 Scope 2 market-based (Mt CO2e)",
+  "value": 1.157,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2023 Scope 2 location-based (Mt CO2e)",
+  "value": 0.829,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2023 Scope 3 (Mt CO2e)",
+  "value": 10.444,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2024 Scope 1 (Mt CO2e)",
+  "value": 9.479,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2024 Scope 2 market-based (Mt CO2e)",
+  "value": 1.26,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2024 Scope 2 location-based (Mt CO2e)",
+  "value": 0.806,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2024 Scope 3 (Mt CO2e)",
+  "value": 10.204,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2025 Scope 1 (Mt CO2e)",
+  "value": 9.839,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2025 Scope 2 market-based (Mt CO2e)",
+  "value": 0.896,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2025 Scope 2 location-based (Mt CO2e)",
+  "value": 0.806,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: 2025 Scope 3 (Mt CO2e)",
+  "value": 10.913,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Largest Scope 3 category: Cat 1 Purchased goods and services (iron ore, coal, alloys) 2025",
+  "value": 6.501,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Largest Scope 3 category: Cat 1 Purchased goods and services (iron ore, coal, alloys) 2024",
+  "value": 5.966,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Intensity: Scope 1-2 per tonne crude steel, Nordic iron-ore route (market-based) (2023)",
+  "value": 1.83,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Intensity: Scope 1-2 per tonne crude steel, Nordic iron-ore route (market-based) (2024)",
+  "value": 1.85,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Intensity: Scope 1-2 per tonne crude steel, Nordic iron-ore route (market-based) (2025)",
+  "value": 1.86,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Intensity: Scope 1-2 per tonne crude steel, US scrap route (market-based) (2023)",
+  "value": 0.51,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Intensity: Scope 1-2 per tonne crude steel, US scrap route (market-based) (2024)",
+  "value": 0.59,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Intensity: Scope 1-2 per tonne crude steel, US scrap route (market-based) (2025)",
+  "value": 0.48,
+  "source": "SSAB AR2025",
+  "page": "p57",
+  "status": "Found in source"
+ },
+ {
+  "where": "Report, Excel, deck",
+  "item": "SSAB: Biogenic CO2 2025 (Mt)",
+  "value": 0.011,
+  "source": "SSAB AR2025",
+  "page": "p84",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report 2.2, App. B",
+  "item": "GWP basis per company",
+  "value": "see Appendix B",
+  "source": "Fortum p64, Vattenfall p127, Ørsted p80, Equinor p115 and p319, Stora Enso p97, UPM p82",
+  "page": "various",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.3, App. B",
+  "item": "Share of Scope 1 under EU ETS, 2025",
+  "value": "49% to 99.8%",
+  "source": "E1-6 tables (Neste p111, Fortum p62, Vattenfall p93, Ørsted p78, Statkraft p79, Equinor p113, Stora Enso p97, SSAB p84); UPM derived from p83",
+  "page": "various",
+  "status": "Verified; UPM share is author's calculation"
+ },
+ {
+  "where": "Report 3.2, App. B",
+  "item": "Scope 3 primary-data share",
+  "value": "Vattenfall 96%, Neste 74.7%, Equinor 2%, SSAB about 3%",
+  "source": "Vattenfall p93, Neste p112, Equinor p114, SSAB p84",
+  "page": "various",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.2, App. B",
+  "item": "Scope 3 categories reported (Figure 21)",
+  "value": "9 x 15 grid",
+  "source": "E1-6 tables: Neste p111, Fortum p62, Vattenfall p93, Ørsted p78, Statkraft p79, Equinor p113, UPM p83-84, Stora Enso p98, SSAB p84",
+  "page": "various",
+  "status": "Verified; 'no reason found' means none in the E1 section"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Neste electricity covered by guarantees of origin, 2025",
+  "value": "90.7%",
+  "source": "Neste AR2025",
+  "page": "p112",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Neste Scope 1 share in EU ETS (model input)",
+  "value": "94%",
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Neste 2019 base year Scope 1+2",
+  "value": "3.52 Mt",
+  "source": "Neste AR2025",
+  "page": "p107",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Neste Scope 1+2 2025 (model start)",
+  "value": "3.08 Mt",
+  "source": "Neste AR2025 (2.669 + 0.412)",
+  "page": "p111",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 4",
+  "item": "Abatement option costs, potentials, lead times, ETS price path, Rotterdam +0.25 Mt",
+  "value": "Table 6",
+  "source": "Author's assumptions informed by DEA, IEA, IEAGHG",
+  "page": "",
+  "status": "Modelling assumption"
+ },
+ {
+  "where": "Report 4.2-4.3, deck",
+  "item": "Model results (2030 1.76 to 2.32 Mt, 2040 0.72 Mt, capex EUR 3.4 bn, -44% best case, GO share 63%)",
+  "value": "Tables 7-8",
+  "source": "Author's model (results.json, sensitivity.json, go_sensitivity.json)",
+  "page": "",
+  "status": "Model output"
+ },
+ {
+  "where": "Report 3.4",
+  "item": "Neste revised targets -24/-50/-80% vs 2019",
+  "value": "",
+  "source": "Neste press release 15 Dec 2025",
+  "page": "",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.4",
+  "item": "Equinor NCI ambition changes (Feb 2025, June 2026)",
+  "value": "",
+  "source": "Equinor CMU 2025; CMD press release 16 June 2026",
+  "page": "",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.4",
+  "item": "Equinor NCI 64.9 g/MJ in 2025 vs 67.4 in 2019",
+  "value": "-4%",
+  "source": "Equinor AR2025",
+  "page": "p105",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 5",
+  "item": "LCA inventory values (52 kWh/kg H2, 1.1 kWh/kg synthesis, 0.15 kWh/kg CO2, 3 g/MJ other)",
+  "value": "Table 10",
+  "source": "IEA, DEA, Dahiru et al.; other inputs is author's assumption",
+  "page": "",
+  "status": "Literature value / assumption"
+ },
+ {
+  "where": "Report 5",
+  "item": "Wind electricity 11 g CO2e/kWh",
+  "value": "",
+  "source": "IPCC AR5 WGIII Annex III (Schlömer et al. 2014)",
+  "page": "",
+  "status": "Literature value"
+ },
+ {
+  "where": "Report 5",
+  "item": "Finnish grid 2025: mean 63.3 g/kWh, percentiles, 35,040 intervals",
+  "value": "",
+  "source": "Energy-Charts API, Fraunhofer ISE (CC BY 4.0)",
+  "page": "",
+  "status": "Downloaded data; author's calculation"
+ },
+ {
+  "where": "Report 5.2",
+  "item": "Electricity Maps Finland 2025: 66.4 g/kWh flow-traced, 72.8 production-based",
+  "value": "",
+  "source": "Electricity Maps",
+  "page": "",
+  "status": "Cross-check value"
+ },
+ {
+  "where": "Report 5",
+  "item": "Diesel 94, HVO default 16, typical 11 g CO2e/MJ; 40% processing mark-up in defaults",
+  "value": "",
+  "source": "RED II Annex V",
+  "page": "",
+  "status": "Regulatory value"
+ },
+ {
+  "where": "Report 5",
+  "item": "RFNBO threshold 28.2 g CO2e/MJ (70% saving vs 94)",
+  "value": "",
+  "source": "RED III; DA 2023/1185",
+  "page": "",
+  "status": "Regulatory value"
+ },
+ {
+  "where": "Report 5.4, abstract, deck, LinkedIn",
+  "item": "Grid counts as fully renewable below 18 g CO2eq/MJ with PPAs and correlation",
+  "value": "Art 4(2)",
+  "source": "Delegated Regulation (EU) 2023/1184",
+  "page": "Art 4(2)",
+  "status": "Verified on EUR-Lex text"
+ },
+ {
+  "where": "Report 5.4",
+  "item": "Monthly matching to 2029, hourly from 2030; EUR 20/MWh or 0.36 x EUA hours count as matched",
+  "value": "Art 6",
+  "source": "Delegated Regulation (EU) 2023/1184",
+  "page": "Art 6",
+  "status": "Verified on EUR-Lex text"
+ },
+ {
+  "where": "Report 5.4",
+  "item": "Finland meets the 18 g condition",
+  "value": "",
+  "source": "Fortum article, October 2024",
+  "page": "",
+  "status": "Company statement (secondary)"
+ },
+ {
+  "where": "Report 5.4, table 11",
+  "item": "Regulatory e-methanol result about 3 g CO2e/MJ",
+  "value": "3.0",
+  "source": "Author's calculation: electricity at zero under DA 2023/1185, other inputs 3 g/MJ",
+  "page": "",
+  "status": "Author's calculation (indicative)"
+ },
+ {
+  "where": "Report 5.5",
+  "item": "Hydrogen GWP100 11.6; leakage 1 to 3% adds 1.1 to 3.4 g/MJ",
+  "value": "",
+  "source": "Sand et al. (2023); leakage rates are author's assumption",
+  "page": "",
+  "status": "Literature value / assumption"
+ },
+ {
+  "where": "Report 5.5",
+  "item": "Dahiru et al. 3.6 and 26.7 g CO2e/MJ; Matzen and Demirel 82 to 86%",
+  "value": "",
+  "source": "Cited papers",
+  "page": "",
+  "status": "Literature value"
+ },
+ {
+  "where": "Report 1.1",
+  "item": "Nordea Crossing 1.5°C: about 330 companies, Scope 3 97%, 1.7°C",
+  "value": "",
+  "source": "Nordea, 29 Oct 2026",
+  "page": "",
+  "status": "Verified on web page"
+ },
+ {
+  "where": "Report 1.1",
+  "item": "CCRM 2025: 55 companies",
+  "value": "",
+  "source": "NewClimate Institute, July 2025",
+  "page": "",
+  "status": "Verified on web page"
+ },
+ {
+  "where": "Report 1.1",
+  "item": "Deloitte Finland 2026: 22 companies, 180+ data points",
+  "value": "",
+  "source": "Deloitte Finland, 4 Nov 2026",
+  "page": "",
+  "status": "Verified on web page"
+ },
+ {
+  "where": "Report 1.1",
+  "item": "Straub et al.: ten assessment methods",
+  "value": "",
+  "source": "Research Square preprint 2025",
+  "page": "",
+  "status": "Verified on preprint"
+ },
+ {
+  "where": "Report 2.1",
+  "item": "Revised ESRS adopted 3 July 2026, applies from FY2027",
+  "value": "",
+  "source": "DR (EU) 2026/1563; EY and Deloitte summaries",
+  "page": "",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.5",
+  "item": "Scorecard points and weight sensitivity",
+  "value": "Table 5",
+  "source": "Author's assessment",
+  "page": "",
+  "status": "Author's judgement"
+ },
+ {
+  "where": "Report 6",
+  "item": "Overall and within-sector ranking",
+  "value": "Table 13",
+  "source": "Author's assessment",
+  "page": "",
+  "status": "Author's judgement"
+ },
+ {
+  "where": "Report 3.1-3.3",
+  "item": "Percentage changes, shares and the 32.6 Mt Scope 1+2 sum",
+  "value": "",
+  "source": "Calculated from the reported values above",
+  "page": "",
+  "status": "Author's calculation"
+ },
+ {
+  "where": "Report 3.4",
+  "item": "Vattenfall totals 23.5 Mt (Q4), 23.72 Mt and 18.91 Mt (targets page), 25.9 Mt incl. 2.4 Mt",
+  "value": "",
+  "source": "Vattenfall Q4 2025 report and targets page",
+  "page": "",
+  "status": "Found in source (web)"
+ },
+ {
+  "where": "Report 3.6",
+  "item": "Avoided emissions: Neste 14.2 Mt, Stora Enso 14.6 Mt; carbon credits 0.6 Mt Vattenfall",
+  "value": "",
+  "source": "Neste AR p36; Stora Enso AR; Vattenfall AR",
+  "page": "",
+  "status": "Found in source; not netted"
+ },
+ {
+  "where": "LinkedIn pack",
+  "item": "Ørsted Scope 1 184,732 t, Scope 3 8,812,092 t, total 8,997,560 t",
+  "value": "",
+  "source": "Ørsted AR2025",
+  "page": "p78",
+  "status": "Verified"
+ },
+ {
+  "where": "LinkedIn pack",
+  "item": "SSAB 9,839 / 896 / 10,912 kt, total 21,647 kt",
+  "value": "",
+  "source": "SSAB AR2025 (printed pp 82-83)",
+  "page": "p84",
+  "status": "Verified"
+ }
+]

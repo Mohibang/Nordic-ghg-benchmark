@@ -1,0 +1,869 @@
+{
+ "companies": [
+  {
+   "name": "Neste",
+   "country": "Finland",
+   "sector": "Renewable & fossil fuels (refining)",
+   "years": {
+    "2023": {
+     "s1": 2.291,
+     "s2m": 0.463,
+     "s2l": 0.503,
+     "s3": 58.0
+    },
+    "2024": {
+     "s1": 2.29,
+     "s2m": 0.393,
+     "s2l": 0.47,
+     "s3": 56.49
+    },
+    "2025": {
+     "s1": 2.669,
+     "s2m": 0.412,
+     "s2l": 0.466,
+     "s3": 51.59
+    }
+   },
+   "boundary": "Operational/financial control per ESRS; ESRS-aligned from 2024 onwards, 2023 not fully comparable",
+   "top_s3": [
+    "Cat 11 Use of sold products",
+    42.24,
+    45.07
+   ],
+   "intensity": [
+    [
+     "Use-phase emission intensity of sold products",
+     "gCO2e/MJ",
+     58,
+     54,
+     54
+    ],
+    [
+     "Customer GHG reduction claimed by Neste (not netted)",
+     "MtCO2e",
+     11.0,
+     12.1,
+     14.2
+    ]
+   ],
+   "targets": {
+    "netzero": "No group-wide net-zero year for Scope 3 stated in sources reviewed; Scope 1-2 -80% by 2040",
+    "near": "Scope 1-2: -24% by 2030, -50% by 2035, -80% by 2040 vs 2019 (revised Dec 2025; replaced -50% by 2030 and carbon-neutral production by 2035)",
+    "s3": "Use-phase emission intensity of sold products -50% by 2040 vs 2020",
+    "base": "2019 (S1-2), 2020 (S3)",
+    "sbti": "Not eligible: as a crude oil refiner Neste falls under the SBTi oil and gas exclusion",
+    "re": "~20% renewable share of energy consumption (2024); no RE100-type target found",
+    "progress": "Scope 1-2 at 3.08 Mt in 2025, -12% vs 2019; the new -24% 2030 target equals the cut already reached in 2024"
+   },
+   "levers": [
+    "Growing renewable diesel & SAF output (Rotterdam expansion) to cut use-phase intensity",
+    "Renewable hydrogen and electrification at Porvoo refinery",
+    "Supplier engagement on feedstock (purchased goods fell from 7.4 to 5.1 Mt)",
+    "Guarantees of origin already cover 90.7% of electricity use (2025); the remaining market-based Scope 2 is mostly purchased heat and steam"
+   ],
+   "gaps": [
+    "The causes of the 17% rise in Scope 1 in 2025 are not broken down in the report",
+    "No absolute Scope 3 target; intensity target can be met while absolute fossil sales stay high",
+    "Avoided emissions are a separate claim and are not netted here"
+   ],
+   "biogenic": 0.467,
+   "sbti_ok": null,
+   "meta": {
+    "gwp": "Not stated",
+    "gwp_p": "",
+    "ets": 94,
+    "ets_p": "p111",
+    "prim": "74.7% of Scope 3 from supplier or partner data (2025)",
+    "prim_p": "p112",
+    "s3": {
+     "1": "R",
+     "2": "",
+     "3": "R",
+     "4": "R",
+     "5": "R",
+     "6": "",
+     "7": "",
+     "8": "",
+     "9": "R",
+     "10": "",
+     "11": "R",
+     "12": "R",
+     "13": "",
+     "14": "",
+     "15": "R"
+    },
+    "s3_p": "p111",
+    "rebase": "Baselines compared with earlier years for major changes; no recalculation threshold stated (p107)"
+   }
+  },
+  {
+   "name": "Fortum",
+   "country": "Finland",
+   "sector": "Power & heat utility",
+   "years": {
+    "2023": {
+     "s1": 1.636,
+     "s2m": 0.045,
+     "s2l": 0.057,
+     "s3": 12.466
+    },
+    "2024": {
+     "s1": 1.351,
+     "s2m": 0.0245,
+     "s2l": 0.0467,
+     "s3": 11.495
+    },
+    "2025": {
+     "s1": 0.758,
+     "s2m": 0.131,
+     "s2l": 0.179,
+     "s3": 11.203
+    }
+   },
+   "boundary": "Group, market-based; 2023 recalculated (-0.2 Mt); heat-loss emissions moved from S3 cat 3 to S2 in 2025",
+   "top_s3": [
+    "Cat 3 Fuel- and energy-related activities (mainly sold electricity)",
+    9.27,
+    9.66
+   ],
+   "intensity": [
+    [
+     "Specific CO2, total energy production",
+     "gCO2/kWh",
+     31,
+     26,
+     16
+    ],
+    [
+     "Specific CO2, power generation",
+     "gCO2/kWh",
+     16,
+     11,
+     8
+    ],
+    [
+     "Share of power from renewables + nuclear",
+     "%",
+     98,
+     99,
+     99
+    ]
+   ],
+   "targets": {
+    "netzero": "Net zero across value chain by 2040 (SBTi-validated)",
+    "near": "Scope 1-2 -85% per MWh by 2030, -90% by 2040 vs 2023; coal exit by end-2027",
+    "s3": "Use of sold fossil fuels -55% by 2033, -90% by 2040 (absolute) vs 2023",
+    "base": "2023",
+    "sbti": "Validated (near- and long-term)",
+    "re": "99% of power generation from fossil-free sources in 2025",
+    "progress": "Scope 1 fell 44% in 2025 after the Suomenoja coal closure and the sale of the recycling and waste business; use of sold fossil fuels was 1.40 Mt in 2025, 47% above the 2023 base year, against a -55% target for 2033"
+   },
+   "levers": [
+    "Coal exit (remaining 1.0 GW) by end-2027",
+    "Hydro and nuclear baseload; growing wind/solar and flexibility",
+    "Decarbonising district heat (heat pumps, electric boilers, biomass)",
+    "Reducing resale of fossil gas (Scope 3 cat 11)"
+   ],
+   "gaps": [
+    "Use of sold gas (cat 11) rose 10% to 1.40 Mt in 2025 because of higher gas sales in Poland, moving away from the 2033 target",
+    "Share of fossil fuels in sales rose from 11% to 13% (2023-25) while emissions fell",
+    "Market-based Scope 2 rose from 0.02 to 0.13 Mt because heat-network losses were moved from Scope 3 to Scope 2",
+    "Biogenic CO2 is reported in its own table, outside the totals"
+   ],
+   "biogenic": null,
+   "sbti_ok": true,
+   "meta": {
+    "gwp": "AR6",
+    "gwp_p": "p64",
+    "ets": 96,
+    "ets_p": "p62",
+    "prim": "Not quantified; primary data for categories 3 and 11 (p64)",
+    "prim_p": "p64",
+    "s3": {
+     "1": "R",
+     "2": "R",
+     "3": "R",
+     "4": "R",
+     "5": "R",
+     "6": "R",
+     "7": "R",
+     "8": "R",
+     "9": "R",
+     "10": "R",
+     "11": "R",
+     "12": "R",
+     "13": "R",
+     "14": "R",
+     "15": "R"
+    },
+    "s3_p": "p62",
+    "rebase": "2023 base year recalculated in 2024 after an inventory update (p237)"
+   }
+  },
+  {
+   "name": "Vattenfall",
+   "country": "Sweden",
+   "sector": "Power & heat utility",
+   "years": {
+    "2024": {
+     "s1": 3.3,
+     "s2m": 0.027,
+     "s2l": 0.032,
+     "s3": 21.3
+    },
+    "2025": {
+     "s1": 3.4,
+     "s2m": 0.031,
+     "s2l": 0.027,
+     "s3": 19.8
+    }
+   },
+   "boundary": "Group incl. controlled or operated joint ventures (ESRS E1-6); the decarbonisation chart in the same report shows slightly different totals (24.3 and 22.8 Mt) without a reconciliation",
+   "top_s3": [
+    "Cat 11 Use of sold products (mainly sold fossil gas)",
+    11.4,
+    10.6
+   ],
+   "intensity": [
+    [
+     "Scope 1-2 intensity (market-based)",
+     "gCO2e/kWh",
+     null,
+     33.7,
+     "33.0"
+    ],
+    [
+     "Scope 1 + Scope 3 sold electricity intensity",
+     "gCO2e/kWh",
+     null,
+     66.6,
+     48.3
+    ]
+   ],
+   "targets": {
+    "netzero": "Net zero 2040 across Scopes 1-3 (SBTi-validated)",
+    "near": "Scope 1-2 intensity -77% by 2030 vs 2017 (25.4 g/kWh); total Scope 1-3 18.2 Mt by 2030 (-65.6%), shown as 18.91 Mt on the targets page after a baseline update",
+    "s3": "Sold fossil fuels (cat 11) -54.6% absolute by 2030 vs 2017; sold electricity intensity -78% by 2030",
+    "base": "2017",
+    "sbti": "Validated (near- and long-term, 1.5C)",
+    "re": "Fossil-free electricity sales +5% in 2025; 100% fossil-free sales targeted in the Netherlands by 2030 and Germany by 2040",
+    "progress": "Total 23.2 Mt vs 18.2 Mt target (-56% vs 2017, target -66%); Scope 1-2 intensity 33.0 g/kWh vs 25.4 g target"
+   },
+   "levers": [
+    "Coal already closed in own operations; gas plants in the Netherlands to move to biogas or hydrogen",
+    "District heat: waste heat, heat pumps, biomass (100% renewable and recycled fuel in Sweden in 2025)",
+    "Shift customer sales from fossil gas to fossil-free electricity and heat pumps",
+    "Offshore and onshore wind (Nordlicht I and II, 1.6 GW, FID in 2025)"
+   ],
+   "gaps": [
+    "Scope 1 rose 3% in 2025 from more running hours at gas plants",
+    "Sold fossil gas (cat 11) rose 8% and is the largest single source, at 48% of the total",
+    "Several totals are published for 2025: 23.2 Mt in the ESRS E1-6 table (used here), 23.5 Mt in the Q4 report, 23.72 Mt on the targets page after a baseline update, and 25.9 Mt if gas sold to previously owned companies (2.4 Mt) is included. The 2030 target is 18.2 Mt in the annual report and 18.91 Mt on the targets page",
+    "0.6 Mt of carbon credits cancelled in 2025; these are kept outside the inventory and the targets"
+   ],
+   "biogenic": 1.1,
+   "sbti_ok": true,
+   "meta": {
+    "gwp": "AR6",
+    "gwp_p": "p127",
+    "ets": 99.8,
+    "ets_p": "p93",
+    "prim": "96% of Scope 3 from primary data",
+    "prim_p": "p93",
+    "s3": {
+     "1": "R",
+     "2": "R",
+     "3": "R",
+     "4": "R",
+     "5": "R",
+     "6": "R",
+     "7": "R",
+     "8": "R",
+     "9": "",
+     "10": "",
+     "11": "R",
+     "12": "R",
+     "13": "",
+     "14": "",
+     "15": "R"
+    },
+    "s3_p": "p93",
+    "rebase": "2030 total target shown as 18.2 Mt (report) and 18.91 Mt (targets page) after a baseline update"
+   }
+  },
+  {
+   "name": "Orsted",
+   "country": "Denmark",
+   "sector": "Offshore wind / renewable power",
+   "years": {
+    "2023": {
+     "s1": 1.585,
+     "s2m": 0.0007,
+     "s2l": 0.093,
+     "s3": null
+    },
+    "2024": {
+     "s1": 0.733,
+     "s2m": 0.0009,
+     "s2l": 0.059,
+     "s3": 7.406
+    },
+    "2025": {
+     "s1": 0.185,
+     "s2m": 0.0007,
+     "s2l": 0.053,
+     "s3": 8.812
+    }
+   },
+   "boundary": "Group; 2024 Scope 3 restated in AR2025 for capital goods allocation method (originally 9.04 Mt)",
+   "top_s3": [
+    "Cat 11 Use of sold products (gas sales)",
+    5.889,
+    4.032
+   ],
+   "intensity": [
+    [
+     "Scope 1-2 intensity",
+     "gCO2e/kWh",
+     null,
+     16,
+     4
+    ],
+    [
+     "Scope 1-3 intensity excl. cat 11",
+     "gCO2e/kWh",
+     null,
+     91,
+     69
+    ]
+   ],
+   "targets": {
+    "netzero": "Net zero 2040 (SBTi-validated)",
+    "near": "Scope 1-2 intensity 10 g/kWh by 2025 (met: 4 g), 6 g by 2030, 1 g by 2040 vs 2018",
+    "s3": "Absolute Scope 3 -50% and use of sold products -67% by 2030 vs 2018 (SBTi); Scope 1-3 intensity excl. cat 11: 75 g/kWh by 2030",
+    "base": "2018",
+    "sbti": "Validated (near- and long-term)",
+    "re": "99% renewable share of generation (met in 2025)",
+    "progress": "Coal exit completed H2 2024; S1 -75% in 2025; S1-3 intensity excl. cat 11 already below 2030 target"
+   },
+   "levers": [
+    "Coal phase-out completed; CHP converted to biomass",
+    "Offshore wind build-out (8.9 GW+)",
+    "Low-emission steel and vessels with suppliers (capital goods)",
+    "Unbundled RECs cover 100% of own electricity use"
+   ],
+   "gaps": [
+    "Scope 3 rose 19% in 2025 because gas sales (cat 11) grew 46%",
+    "Capital goods method change (spreading over asset life) makes 2024 restated vs original very different (3.05 vs 1.41 Mt)",
+    "Market-based S2 near zero relies on unbundled certificates",
+    "Biogenic CO2 from biomass CHP (~4.6 Mt in 2024) sits outside Scope 1"
+   ],
+   "biogenic": 4.32,
+   "sbti_ok": true,
+   "meta": {
+    "gwp": "AR6",
+    "gwp_p": "p80",
+    "ets": 71,
+    "ets_p": "p78",
+    "prim": "Not quantified",
+    "prim_p": "",
+    "s3": {
+     "1": "R",
+     "2": "R",
+     "3": "R",
+     "4": "R",
+     "5": "R",
+     "6": "R",
+     "7": "R",
+     "8": "",
+     "9": "R",
+     "10": "",
+     "11": "R",
+     "12": "",
+     "13": "",
+     "14": "",
+     "15": ""
+    },
+    "s3_p": "p78",
+    "rebase": "Scope 1-2 intensity base year moved from 2006 to 2018 at SBTi validation (p76); 2024 Scope 3 restated (p78)"
+   }
+  },
+  {
+   "name": "Statkraft",
+   "country": "Norway",
+   "sector": "Renewable power (hydro, wind, solar; some gas)",
+   "years": {
+    "2024": {
+     "s1": 1.16,
+     "s2m": 0.0011,
+     "s2l": 0.151,
+     "s3": 4.436
+    },
+    "2025": {
+     "s1": 1.179,
+     "s2m": 0.0005,
+     "s2l": 0.143,
+     "s3": 4.839
+    }
+   },
+   "boundary": "Operational control; 2024 Scope 1 adjusted for biomass; six Scope 3 categories reported as material in 2025",
+   "top_s3": [
+    "Cat 3 Fuel and energy related (electricity bought for resale)",
+    2.207,
+    2.782
+   ],
+   "intensity": [
+    [
+     "Scope 1-2 intensity of power generation",
+     "gCO2e/kWh",
+     null,
+     14.7,
+     14.8
+    ]
+   ],
+   "targets": {
+    "netzero": "Net-zero ambition by 2040 (not yet detailed or validated)",
+    "near": "Keep Scope 1-2 intensity of power generation below 20 g/kWh through 2030 (a ceiling above today's level)",
+    "s3": "No Scope 3 target; supplier engagement only",
+    "base": "None (intensity ceiling)",
+    "sbti": "No SBTi targets",
+    "re": "Mainly hydropower; gas plants kept for flexibility in Germany and the UK",
+    "progress": "14.8 g/kWh in 2025, below the 20 g ceiling; no absolute reduction target yet, revision due in 2026"
+   },
+   "levers": [
+    "Renewable build-out (hydro, wind, solar, batteries)",
+    "Phase-out, CCS retrofit or low-carbon fuels for gas plants before 2040",
+    "Sale of district heating business (removes future Scope 1, raised cat 11 in 2025)",
+    "Supplier engagement on construction materials (capital goods -36%)"
+   ],
+   "gaps": [
+    "Company states it has no transition plan fully aligned with ESRS and no absolute 2030 targets",
+    "Scope 3 rose 9% in 2025, mainly in cat 11 (use of sold products), which rose from 0.46 to 1.61 Mt. The report links these emissions mainly to the sale of the district heating business and to gas deliveries to peaking plants in the UK, but does not explain how the sale is counted; this should be disclosed",
+    "Scope 3 still largely estimated; nine categories assessed as not material",
+    "Biogenic CO2 from biomass plants (0.55 Mt) sits outside Scope 1"
+   ],
+   "biogenic": 0.549,
+   "sbti_ok": true,
+   "meta": {
+    "gwp": "Not stated",
+    "gwp_p": "",
+    "ets": 90.1,
+    "ets_p": "p79",
+    "prim": "Not quantified",
+    "prim_p": "",
+    "s3": {
+     "1": "R",
+     "2": "R",
+     "3": "R",
+     "4": "X",
+     "5": "X",
+     "6": "X",
+     "7": "X",
+     "8": "X",
+     "9": "X",
+     "10": "X",
+     "11": "R",
+     "12": "R",
+     "13": "X",
+     "14": "X",
+     "15": "R"
+    },
+    "s3_p": "p79",
+    "rebase": "No base year (intensity ceiling); 2024 Scope 1 adjusted for biomass (p79)"
+   }
+  },
+  {
+   "name": "Equinor",
+   "country": "Norway",
+   "sector": "Oil & gas (with renewables)",
+   "years": {
+    "2024": {
+     "s1": 8.3,
+     "s2m": 1.5,
+     "s2l": 0.08,
+     "s3": 278.9
+    },
+    "2025": {
+     "s1": 7.8,
+     "s2m": 1.2,
+     "s2l": 0.08,
+     "s3": 287.6
+    }
+   },
+   "boundary": "Financial control for gross S1-3 (ESRS E1-6, Annual Report 2025 p113; total market-based 296.7 Mt as reported, 296.6 from rounded parts). Operated (100%) S1 also reported: 10.0 Mt in 2025. S3 = sum of disclosed significant categories",
+   "top_s3": [
+    "Cat 11 Use of sold products",
+    257.78,
+    251.4
+   ],
+   "intensity": [
+    [
+     "Net carbon intensity (S1-3 incl. cat 11; 67.4 in 2019)",
+     "gCO2e/MJ",
+     null,
+     null,
+     64.9
+    ],
+    [
+     "Upstream CO2 intensity (operated)",
+     "kgCO2/boe",
+     null,
+     6.2,
+     6.3
+    ]
+   ],
+   "targets": {
+    "netzero": "Net zero by 2050 'in step with society' (ambition incl. Scope 3)",
+    "near": "Operated S1-2 -50% net by 2030 vs 2015; upstream CO2 6 kg/boe by 2030",
+    "s3": "Net carbon intensity -15 to 30% by 2035 vs 2019 (June 2026). Earlier steps: -20% (2030) and -40% (2035) until Feb 2025, then -15 to 20% and -30 to 40%",
+    "base": "2015 (S1-2), 2019 (NCI)",
+    "sbti": "Not eligible: SBTi does not currently validate oil and gas companies",
+    "re": "Renewables are a small part of production; no renewable share used in this study",
+    "progress": "Operated S1-2 -34% vs 2015 by end-2025; NCI 4% below 2019 (64.9 against 67.4 gCO2e/MJ)"
+   },
+   "levers": [
+    "Electrification of Norwegian shelf (power from shore, Hywind Tampen)",
+    "Near-zero methane and flaring",
+    "CCS: Northern Lights (1.5 Mtpa) and UK projects",
+    "Offshore wind (Dogger Bank, Empire Wind, Baltyk)"
+   ],
+   "gaps": [
+    "Scope 3 is 97% of total and grew 3% in 2025; no absolute Scope 3 target",
+    "Market-based S2 (1.2 Mt) is far above location-based (0.08 Mt) because AIB residual-mix factors are used where no certificates are bought; the effect is not quantified in the report",
+    "Transition ambitions were weakened twice (Feb 2025 and June 2026)",
+    "Two boundaries (operated vs financial control) make headline numbers easy to mix up"
+   ],
+   "biogenic": 0.02,
+   "sbti_ok": false,
+   "meta": {
+    "gwp": "AR6 (glossary p319 cites AR5)",
+    "gwp_p": "p115",
+    "ets": 64,
+    "ets_p": "p113",
+    "prim": "2% of Scope 3 from primary data",
+    "prim_p": "p114",
+    "s3": {
+     "1": "R",
+     "2": "R",
+     "3": "",
+     "4": "R",
+     "5": "",
+     "6": "",
+     "7": "",
+     "8": "",
+     "9": "",
+     "10": "R",
+     "11": "R",
+     "12": "R",
+     "13": "",
+     "14": "",
+     "15": "R"
+    },
+    "s3_p": "p113",
+    "rebase": "Targets and baselines adjusted for a 2025 operational-control boundary change (p107)"
+   }
+  },
+  {
+   "name": "UPM",
+   "country": "Finland",
+   "sector": "Forest industry / biomaterials",
+   "years": {
+    "2024": {
+     "s1": 2.18,
+     "s2m": 1.2,
+     "s2l": 1.64,
+     "s3": 8.17
+    },
+    "2025": {
+     "s1": 2.08,
+     "s2m": 0.79,
+     "s2l": 1.54,
+     "s3": 7.68
+    }
+   },
+   "boundary": "Fossil CO2 only for S1-2 (other GHGs not included), with reasonable assurance on S1-2; biogenic CO2 reported separately (12.1 Mt S1 in 2025)",
+   "top_s3": [
+    "Cat 1 Purchased goods and services",
+    2.92,
+    2.97
+   ],
+   "intensity": [
+    [
+     "Total GHG (market-based) per net revenue",
+     "tCO2e/EUR m",
+     null,
+     1120,
+     1090
+    ]
+   ],
+   "targets": {
+    "netzero": "Committed to set an SBTi net-zero target; long-term target to be set in 2026 once FLAG guidance is available",
+    "near": "Scope 1-2 fossil CO2 -65% by 2030 vs 2015 (SBTi-approved)",
+    "s3": "Materials & logistics CO2 -30% by 2030 vs 2018 (SBTi-approved)",
+    "base": "2015 (S1-2), 2018 (S3)",
+    "sbti": "Near-term validated; long-term pending FLAG guidance",
+    "re": "UPM Energy portfolio 99% fossil-free (hydro + nuclear incl. OL3)",
+    "progress": "S1-2 -58% vs 2015 (target -65%); S3 materials & logistics -22% vs 2018 (target -30%)"
+   },
+   "levers": [
+    "Fuel switching from coal/peat/gas to biomass at mills",
+    "Buying fossil-free electricity (market-based S2 -34% in 2025)",
+    "'-30 by 30' supplier programme for chemicals, pulp and logistics",
+    "Biochemicals (Leuna) and biofuels substituting fossil products"
+   ],
+   "gaps": [
+    "Scope 1-2 counted as fossil CO2 only, not full CO2e (CH4/N2O excluded)",
+    "Upstream transport (cat 4) rose 8% and is above its 2030 path",
+    "Scope 3 categories 9, 11, 12 largely not quantified",
+    "Forest carbon sink (-1.9 Mt) reported alongside but not netted, so it is kept separate"
+   ],
+   "biogenic": 12.14,
+   "sbti_ok": true,
+   "meta": {
+    "gwp": "IPCC values, version not stated",
+    "gwp_p": "p82",
+    "ets": 75,
+    "ets_p": "p83 (1.55 of 2.08 Mt, author's calculation)",
+    "prim": "40% of logistics data from suppliers; 99% primary data for main raw materials (p81, p84)",
+    "prim_p": "p81, p84",
+    "s3": {
+     "1": "R",
+     "2": "R",
+     "3": "R",
+     "4": "R",
+     "5": "R",
+     "6": "R",
+     "7": "R",
+     "8": "X",
+     "9": "X",
+     "10": "R",
+     "11": "X",
+     "12": "X",
+     "13": "X",
+     "14": "X",
+     "15": "X"
+    },
+    "s3_p": "p83-84",
+    "rebase": "Not stated"
+   }
+  },
+  {
+   "name": "Stora Enso",
+   "country": "Finland/Sweden",
+   "sector": "Forest industry / packaging",
+   "years": {
+    "2024": {
+     "s1": 1.33,
+     "s2m": 0.06,
+     "s2l": 0.45,
+     "s3": 4.4
+    },
+    "2025": {
+     "s1": 1.14,
+     "s2m": 0.05,
+     "s2l": 0.47,
+     "s3": 4.48
+    }
+   },
+   "boundary": "Consolidated (ESRS E1-6); target-tracking figures in ESG presentation use a different boundary (S1-2 1.03 Mt)",
+   "top_s3": [
+    "Cat 10 Processing of sold products",
+    1.84,
+    1.79
+   ],
+   "intensity": [
+    [
+     "Total GHG (market-based) per net revenue",
+     "tCO2e/EUR m",
+     null,
+     636,
+     607
+    ]
+   ],
+   "targets": {
+    "netzero": "Net zero by 2040 (The Climate Pledge commitment); not SBTi-validated",
+    "near": "Scope 1-2 -50% absolute by 2030 vs 2019 (SBTi-approved, 1.5C)",
+    "s3": "Scope 3 -50% absolute by 2030 vs 2019 (SBTi-approved)",
+    "base": "2019",
+    "sbti": "Near-term validated; net zero not validated",
+    "re": "No separate RE target found; energy switch to renewables is a stated action",
+    "progress": "S1-2 -61% vs 2019 (target already passed); S3 -38% (target -50%), up slightly in 2025"
+   },
+   "levers": [
+    "Fuel switches and energy efficiency at mills",
+    "Supplier decarbonisation and logistics optimisation",
+    "Product innovation replacing fossil-based packaging (substitution -14.6 Mt claimed)",
+    "Forest carbon sink -3.8 Mt and product storage -1.9 Mt (reported separately)"
+   ],
+   "gaps": [
+    "Two different Scope 1-2 numbers (1.14+0.05 in ESRS vs 1.03 in target tracking); the boundary is not explained",
+    "Downstream transport (cat 9) not assessed",
+    "Scope 3 rose 2% in 2025 with higher production; no intensity metric per tonne",
+    "Substitution and removal claims are large relative to emissions and need careful reading"
+   ],
+   "biogenic": null,
+   "sbti_ok": true,
+   "meta": {
+    "gwp": "AR4",
+    "gwp_p": "p97",
+    "ets": 49,
+    "ets_p": "p97",
+    "prim": "Share of primary data not quantified (p98)",
+    "prim_p": "p98",
+    "s3": {
+     "1": "R",
+     "2": "X",
+     "3": "R",
+     "4": "R",
+     "5": "X",
+     "6": "X",
+     "7": "X",
+     "8": "X",
+     "9": "",
+     "10": "R",
+     "11": "X",
+     "12": "X",
+     "13": "X",
+     "14": "X",
+     "15": "X"
+    },
+    "s3_p": "p98",
+    "rebase": "Comparatives revised for new data and method (p99)"
+   }
+  },
+  {
+   "name": "SSAB",
+   "country": "Sweden/Finland",
+   "sector": "Steel",
+   "years": {
+    "2023": {
+     "s1": 9.947,
+     "s2m": 1.157,
+     "s2l": 0.829,
+     "s3": 10.444
+    },
+    "2024": {
+     "s1": 9.479,
+     "s2m": 1.26,
+     "s2l": 0.806,
+     "s3": 10.204
+    },
+    "2025": {
+     "s1": 9.839,
+     "s2m": 0.896,
+     "s2l": 0.806,
+     "s3": 10.913
+    }
+   },
+   "boundary": "Group (ESRS E1-6); Scope 3 covers categories 1-8 and 10; a new Scope 3 data system changed emission factors in 2025",
+   "top_s3": [
+    "Cat 1 Purchased goods and services (iron ore, coal, alloys)",
+    6.501,
+    5.966
+   ],
+   "intensity": [
+    [
+     "Scope 1-2 per tonne crude steel, Nordic iron-ore route (market-based)",
+     "tCO2e/t",
+     1.83,
+     1.85,
+     1.86
+    ],
+    [
+     "Scope 1-2 per tonne crude steel, US scrap route (market-based)",
+     "tCO2e/t",
+     0.51,
+     0.59,
+     0.48
+    ]
+   ],
+   "targets": {
+    "netzero": "Net zero by 2045, 93% reduction (SBTi Net Zero Standard)",
+    "near": "Scope 1-2 plus Scope 3 cat 1, 3, 4: -47.9% absolute by 2033 vs 2018 (SBTi-validated)",
+    "s3": "Included in the 2033 absolute target (cat 1, 3, 4); cat 10 added for net zero",
+    "base": "2018",
+    "sbti": "Validated (near-term and net zero)",
+    "re": "Fossil-free electricity purchases cut market-based Scope 2 by 29% in 2025",
+    "progress": "-4.8% vs 2018 by 2025 against -47.9% by 2033; the path is stepwise as blast furnaces close"
+   },
+   "levers": [
+    "Electric arc furnace at Oxelösund (start planned 2026) replacing blast furnaces",
+    "HYBRIT fossil-free iron and the Luleå mini-mill transformation",
+    "Fossil-free electricity contracts in Sweden and Finland",
+    "Supplier-specific data and low-carbon inputs for Scope 3"
+   ],
+   "gaps": [
+    "Almost no reduction yet: 2025 total above 2024 (+3.4%)",
+    "Scope 3 change partly from a new emission factor system, which hurts comparability",
+    "Categories 9, 11 and 12 not reported",
+    "Raahe (Finland) transformation timing not fixed"
+   ],
+   "biogenic": 0.011,
+   "sbti_ok": true,
+   "meta": {
+    "gwp": "Not stated",
+    "gwp_p": "",
+    "ets": 92,
+    "ets_p": "p84",
+    "prim": "About 3% of Scope 3 from supplier-specific data",
+    "prim_p": "p84",
+    "s3": {
+     "1": "R",
+     "2": "R",
+     "3": "R",
+     "4": "R",
+     "5": "R",
+     "6": "R",
+     "7": "R",
+     "8": "R",
+     "9": "",
+     "10": "R",
+     "11": "",
+     "12": "",
+     "13": "",
+     "14": "",
+     "15": ""
+    },
+    "s3_p": "p84",
+    "rebase": "New Scope 3 data system changed emission factors in 2025; base-year recalculation not stated"
+   }
+  }
+ ],
+ "sources": {
+  "Neste": [
+   "https://www.neste.com/files/pdf/3zHO401Kf2W4YihDtm9uNK-Neste_Annual_Report_2025.pdf",
+   "https://www.neste.com/files/pdf/7spez01rONU0ftvjP9pujP-Neste_Annual_Report_2025_Sustainability_Data_Package.pdf"
+  ],
+  "Fortum": [
+   "https://www.fortum.com/sustainability/our-progress",
+   "https://www.fortum.com/sustainability/approach/sustainability-targets",
+   "https://www.fortum.com/sites/default/files/investor-documents/Fortum-Financials2025.pdf"
+  ],
+  "UPM": [
+   "https://mb.cision.com/Main/23100/4315173/3963782.pdf (UPM Annual Report 2025, E1-6)",
+   "https://www.upm.com/sustainability/climate/"
+  ],
+  "Stora Enso": [
+   "https://www.storaenso.com/-/media/documents/download-center/documents/annual-reports/2025/storaenso_annual_report_2025.pdf",
+   "https://www.storaenso.com/-/media/documents/download-center/documents/investor-relations/2025/stora-enso-esg-presentation-q42025.pdf"
+  ],
+  "Orsted": [
+   "https://cdn.orsted.com/-/media/annual-2025/annual-report-2025.pdf",
+   "https://cdn.orsted.com/-/media/annual2024/orsted-annual-report-2024.pdf"
+  ],
+  "Vattenfall": [
+   "https://group.vattenfall.com/globalassets/com/sustainability/vattenfall-annual-and-sustainability-report-2025.pdf"
+  ],
+  "Statkraft": [
+   "https://www.statkraft.com/globalassets/0/.com/6-investor-relations/reports-and-presentations/2025/q4/annual-report-2025-statkraft-as.pdf"
+  ],
+  "SSAB": [
+   "https://www.ssab.com/-/media/files/company/investors/annual-reports/2025/ssab-annual-report-2025.pdf"
+  ],
+  "Equinor": [
+   "https://cdn.sanity.io/files/h61q9gi9/global/9b3eac2a01f1ce70efa5c751106472c1a59a0ee3.pdf (Equinor Annual Report 2025, E1-6 p113)",
+   "https://sustainability.equinor.com/climate",
+   "https://www.equinor.com/sustainability/energy-transition-plan"
+  ]
+ }
+}

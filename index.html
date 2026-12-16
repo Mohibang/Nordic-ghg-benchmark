@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Decarbonisation in Nordic Energy and Heavy Industry | Mohib Abbasi</title>
+<meta name="description" content="Scope 1 to 3 GHG benchmark of nine Nordic energy and industry companies from their 2025 ESRS reports, with a Pyomo pathway model for Neste's 2030 target and an ISO 14040/44 LCA of e-methanol on the Finnish grid.">
+<style>
+  body { font-family: "Times New Roman", Times, serif; color: #111; background: #fff; margin: 0; line-height: 1.55; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { color: #1f2f4d; font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  .sub { color: #555; margin: 0 0 28px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 32px; padding: 0; list-style: none; }
+  .links a { display: inline-block; padding: 10px 16px; border: 1px solid #1f2f4d; border-radius: 4px; color: #1f2f4d; text-decoration: none; }
+  .links a.primary { background: #1f2f4d; color: #fff; }
+  .links a:hover { background: #e8ebf1; color: #1f2f4d; }
+  h2 { color: #1f2f4d; font-size: 1.3rem; margin: 32px 0 8px; }
+  p, li { text-align: justify; }
+  img { max-width: 100%; height: auto; border: 1px solid #ddd; margin: 12px 0 4px; }
+  .cap { color: #555; font-size: 0.95rem; margin: 0 0 16px; }
+  footer { color: #666; font-size: 0.9rem; border-top: 1px solid #ddd; margin-top: 40px; padding-top: 16px; }
+  footer a { color: #1f2f4d; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Decarbonisation in Nordic Energy and Heavy Industry</h1>
+  <p class="sub">An independent GHG benchmarking study of nine Nordic companies, 2024 vs 2025. By Mohib Abbasi, December 2026.</p>
+
+  <ul class="links">
+    <li><a class="primary" href="report/Nordic_GHG_Benchmark_Study_2025.pdf">Read the study (PDF, 38 pages)</a></li>
+    <li><a href="model/Nordic_GHG_Benchmark_2024-2025.xlsx">Excel model</a></li>
+    <li><a href="report/Nordic_GHG_Benchmark_Slides.pptx">Slides</a></li>
+    <li><a href="report/Nordic_GHG_Benchmark_Study_2025.docx">Word version</a></li>
+    <li><a href="https://github.com/Mohibang/Nordic-ghg-benchmark">Code and data on GitHub</a></li>
+  </ul>
+
+  <h2>What it covers</h2>
+  <p>Scope 1, 2 and 3 emissions of Neste, Fortum, Vattenfall, Ørsted, Statkraft, Equinor, UPM, Stora Enso and SSAB, taken from their 2025 CSRD / ESRS E1 reports. The study compares climate targets and SBTi status, scores disclosure quality, and looks at the carbon flows that sit outside the inventory. Two extensions test the numbers: a Pyomo optimisation model of Neste's Scope 1 and 2 pathway, and a life cycle assessment structured to ISO 14040/44 of e-methanol against waste-based HVO, using 15-minute Finnish grid data for 2025. Every figure is traced to its source page in the provenance log.</p>
+
+  <h2>Main findings</h2>
+  <ul>
+    <li>Scope 3 is 50 to 98% of every footprint.</li>
+    <li>Coal exit is the biggest operational lever: Ørsted cut Scope 1 by 75% and Fortum by 44%.</li>
+    <li>Neste's -24% by 2030 target is reachable in the model, but the original -50% was out of reach under the lead times assumed.</li>
+    <li>Grid-based e-methanol in Finland can be certified as an RFNBO while physically emitting more than HVO.</li>
+  </ul>
+
+  <img src="charts/neste_wedges.png" alt="Neste Scope 1 and 2 abatement pathway by option">
+  <p class="cap">Neste Scope 1 and 2 pathway from the optimisation model.</p>
+  <img src="charts/lca_emethanol.png" alt="Life cycle emissions of e-methanol compared with HVO">
+  <p class="cap">E-methanol compared with waste-based HVO.</p>
+
+  <footer>
+    Independent analysis of public information. Not investment advice. Report and data: CC BY 4.0 (credit: Mohib Abbasi). Code: MIT.
+    <a href="https://github.com/Mohibang/Nordic-ghg-benchmark/blob/main/Provenance_log.md">Provenance log</a>.
+  </footer>
+</main>
+</body>
+</html>

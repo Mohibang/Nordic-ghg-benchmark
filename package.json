@@ -1,0 +1,12 @@
+{
+  "name": "nordic-ghg-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build scripts for the Word report and slides of the Nordic GHG Benchmark Study 2025",
+  "license": "MIT",
+  "author": "Mohib Abbasi",
+  "dependencies": {
+    "docx": "^9.5.0",
+    "pptxgenjs": "^4.0.1"
+  }
+}

@@ -1,0 +1,37 @@
+[
+ {
+  "option": "Renewable electricity (PPAs, GOs)",
+  "levelised_eur_t": 8,
+  "potential_mt": 0.41
+ },
+ {
+  "option": "Energy efficiency programme",
+  "levelised_eur_t": 21,
+  "potential_mt": 0.2
+ },
+ {
+  "option": "Electrified process heat",
+  "levelised_eur_t": 152,
+  "potential_mt": 0.4
+ },
+ {
+  "option": "CCS on hydrogen units",
+  "levelised_eur_t": 155,
+  "potential_mt": 0.6
+ },
+ {
+  "option": "Porvoo crude-to-renewables conversion",
+  "levelised_eur_t": 212,
+  "potential_mt": 1.2
+ },
+ {
+  "option": "Electrolytic H2, 300 MW",
+  "levelised_eur_t": 300,
+  "potential_mt": 0.35
+ },
+ {
+  "option": "Electrolytic H2, 120 MW",
+  "levelised_eur_t": 320,
+  "potential_mt": 0.15
+ }
+]

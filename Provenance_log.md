@@ -1,0 +1,211 @@
+# Provenance log
+
+Every number in the report, the Excel model, the slides and the LinkedIn pack, with its source. Page numbers are PDF pages of the 2025 reports listed in the References of the report.
+
+Status: *Verified on E1 table page* means the value was read in the company's E1-6 table. *Found in source* means it was found on the page given. *Model output*, *Modelling assumption*, *Author's calculation* and *Author's judgement* are the author's own work. No value is left untraced.
+
+| Where | Item | Value | Source | Page | Status |
+|---|---|---|---|---|---|
+| Report, Excel, deck | Neste: 2023 Scope 1 (Mt CO2e) | 2.291 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2023 Scope 2 market-based (Mt CO2e) | 0.463 | Neste AR2025 | p36 | Found in source |
+| Report, Excel, deck | Neste: 2023 Scope 2 location-based (Mt CO2e) | 0.503 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2023 Scope 3 (Mt CO2e) | 58.0 | Neste AR2025 | p112 | Found in source (E1 section) |
+| Report, Excel, deck | Neste: 2024 Scope 1 (Mt CO2e) | 2.29 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2024 Scope 2 market-based (Mt CO2e) | 0.393 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2024 Scope 2 location-based (Mt CO2e) | 0.47 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2024 Scope 3 (Mt CO2e) | 56.49 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2025 Scope 1 (Mt CO2e) | 2.669 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2025 Scope 2 market-based (Mt CO2e) | 0.412 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2025 Scope 2 location-based (Mt CO2e) | 0.466 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: 2025 Scope 3 (Mt CO2e) | 51.59 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: Largest Scope 3 category: Cat 11 Use of sold products 2025 | 42.24 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: Largest Scope 3 category: Cat 11 Use of sold products 2024 | 45.07 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: Intensity: Use-phase emission intensity of sold products (2023) | 58 | Neste AR2025 | p112 | Found in source (E1 section) |
+| Report, Excel, deck | Neste: Intensity: Use-phase emission intensity of sold products (2024) | 54 | Neste AR2025 | p18 | Found in source |
+| Report, Excel, deck | Neste: Intensity: Use-phase emission intensity of sold products (2025) | 54 | Neste AR2025 | p18 | Found in source |
+| Report, Excel, deck | Neste: Intensity: Customer GHG reduction claimed by Neste (not netted) (2023) | 11.0 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: Intensity: Customer GHG reduction claimed by Neste (not netted) (2024) | 12.1 | Neste AR2025 | p111 | Verified on E1 table page |
+| Report, Excel, deck | Neste: Intensity: Customer GHG reduction claimed by Neste (not netted) (2025) | 14.2 | Neste AR2025 | p110 | Found in source (E1 section) |
+| Report, Excel, deck | Neste: Biogenic CO2 2025 (Mt) | 0.467 | Neste AR2025 | p112 | Found in source (E1 section) |
+| Report, Excel, deck | Fortum: 2023 Scope 1 (Mt CO2e) | 1.636 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2023 Scope 2 market-based (Mt CO2e) | 0.045 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2023 Scope 2 location-based (Mt CO2e) | 0.057 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2023 Scope 3 (Mt CO2e) | 12.466 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2024 Scope 1 (Mt CO2e) | 1.351 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2024 Scope 2 market-based (Mt CO2e) | 0.0245 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2024 Scope 2 location-based (Mt CO2e) | 0.0467 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2024 Scope 3 (Mt CO2e) | 11.495 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2025 Scope 1 (Mt CO2e) | 0.758 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2025 Scope 2 market-based (Mt CO2e) | 0.131 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2025 Scope 2 location-based (Mt CO2e) | 0.179 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: 2025 Scope 3 (Mt CO2e) | 11.203 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: Largest Scope 3 category: Cat 3 Fuel- and energy-related activities (mainly sold electricity) 2025 | 9.27 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: Largest Scope 3 category: Cat 3 Fuel- and energy-related activities (mainly sold electricity) 2024 | 9.66 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: Intensity: Specific CO2, total energy production (2023) | 31 | Fortum Financials 2025 | p61 | Found in source (E1 section) |
+| Report, Excel, deck | Fortum: Intensity: Specific CO2, total energy production (2024) | 26 | Fortum Financials 2025 | p14 | Found in source |
+| Report, Excel, deck | Fortum: Intensity: Specific CO2, total energy production (2025) | 16 | Fortum Financials 2025 | p11 | Found in source |
+| Report, Excel, deck | Fortum: Intensity: Specific CO2, power generation (2023) | 16 | Fortum Financials 2025 | p11 | Found in source |
+| Report, Excel, deck | Fortum: Intensity: Specific CO2, power generation (2024) | 11 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: Intensity: Specific CO2, power generation (2025) | 8 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: Intensity: Share of power from renewables + nuclear (2023) | 98 | Fortum Financials 2025 | p63 | Found in source (E1 section) |
+| Report, Excel, deck | Fortum: Intensity: Share of power from renewables + nuclear (2024) | 99 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Fortum: Intensity: Share of power from renewables + nuclear (2025) | 99 | Fortum Financials 2025 | p62 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2024 Scope 1 (Mt CO2e) | 3.3 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2024 Scope 2 market-based (Mt CO2e) | 0.027 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2024 Scope 2 location-based (Mt CO2e) | 0.032 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2024 Scope 3 (Mt CO2e) | 21.3 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2025 Scope 1 (Mt CO2e) | 3.4 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2025 Scope 2 market-based (Mt CO2e) | 0.031 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2025 Scope 2 location-based (Mt CO2e) | 0.027 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: 2025 Scope 3 (Mt CO2e) | 19.8 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: Largest Scope 3 category: Cat 11 Use of sold products (mainly sold fossil gas) 2025 | 11.4 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: Largest Scope 3 category: Cat 11 Use of sold products (mainly sold fossil gas) 2024 | 10.6 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel | Vattenfall: Intensity: Scope 1-2 intensity (market-based) (2023) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | Vattenfall: Intensity: Scope 1-2 intensity (market-based) (2024) | 33.7 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel | Vattenfall: Intensity: Scope 1-2 intensity (market-based) (2025) | 33.0 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel | Vattenfall: Intensity: Scope 1 + Scope 3 sold electricity intensity (2023) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | Vattenfall: Intensity: Scope 1 + Scope 3 sold electricity intensity (2024) | 66.6 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: Intensity: Scope 1 + Scope 3 sold electricity intensity (2025) | 48.3 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Vattenfall: Biogenic CO2 2025 (Mt) | 1.1 | Vattenfall A&S Report 2025 | p93 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2023 Scope 1 (Mt CO2e) | 1.585 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2023 Scope 2 market-based (Mt CO2e) | 0.0007 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2023 Scope 2 location-based (Mt CO2e) | 0.093 | Ørsted AR2025 | p9 | Found in source |
+| Report, Excel | Ørsted: 2023 Scope 3 (Mt CO2e) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | Ørsted: 2024 Scope 1 (Mt CO2e) | 0.733 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2024 Scope 2 market-based (Mt CO2e) | 0.0009 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2024 Scope 2 location-based (Mt CO2e) | 0.059 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2024 Scope 3 (Mt CO2e) | 7.406 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2025 Scope 1 (Mt CO2e) | 0.185 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2025 Scope 2 market-based (Mt CO2e) | 0.0007 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2025 Scope 2 location-based (Mt CO2e) | 0.053 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: 2025 Scope 3 (Mt CO2e) | 8.812 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: Largest Scope 3 category: Cat 11 Use of sold products (gas sales) 2025 | 5.889 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: Largest Scope 3 category: Cat 11 Use of sold products (gas sales) 2024 | 4.032 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel | Ørsted: Intensity: Scope 1-2 intensity (2023) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | Ørsted: Intensity: Scope 1-2 intensity (2024) | 16 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Ørsted: Intensity: Scope 1-2 intensity (2025) | 4 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel | Ørsted: Intensity: Scope 1-3 intensity excl. cat 11 (2023) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | Ørsted: Intensity: Scope 1-3 intensity excl. cat 11 (2024) | 91 | Ørsted AR2025 | p6 | Found in source |
+| Report, Excel, deck | Ørsted: Intensity: Scope 1-3 intensity excl. cat 11 (2025) | 69 | Ørsted AR2025 | p77 | Found in source (E1 section) |
+| Report, Excel, deck | Ørsted: Biogenic CO2 2025 (Mt) | 4.32 | Ørsted AR2025 | p78 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2024 Scope 1 (Mt CO2e) | 1.16 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2024 Scope 2 market-based (Mt CO2e) | 0.0011 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2024 Scope 2 location-based (Mt CO2e) | 0.151 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2024 Scope 3 (Mt CO2e) | 4.436 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2025 Scope 1 (Mt CO2e) | 1.179 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2025 Scope 2 market-based (Mt CO2e) | 0.0005 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2025 Scope 2 location-based (Mt CO2e) | 0.143 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: 2025 Scope 3 (Mt CO2e) | 4.839 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: Largest Scope 3 category: Cat 3 Fuel and energy related (electricity bought for resale) 2025 | 2.207 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: Largest Scope 3 category: Cat 3 Fuel and energy related (electricity bought for resale) 2024 | 2.782 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel | Statkraft: Intensity: Scope 1-2 intensity of power generation (2023) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | Statkraft: Intensity: Scope 1-2 intensity of power generation (2024) | 14.7 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: Intensity: Scope 1-2 intensity of power generation (2025) | 14.8 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Statkraft: Biogenic CO2 2025 (Mt) | 0.549 | Statkraft AR2025 | p79 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: 2024 Scope 1 (Mt CO2e) | 8.3 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: 2024 Scope 2 market-based (Mt CO2e) | 1.5 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: 2024 Scope 2 location-based (Mt CO2e) | 0.08 | Equinor AR2025 | p112 | Found in source (E1 section) |
+| Report, Excel, deck | Equinor: 2024 Scope 3 (Mt CO2e) | 278.9 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: 2025 Scope 1 (Mt CO2e) | 7.8 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: 2025 Scope 2 market-based (Mt CO2e) | 1.2 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: 2025 Scope 2 location-based (Mt CO2e) | 0.08 | Equinor AR2025 | p112 | Found in source (E1 section) |
+| Report, Excel, deck | Equinor: 2025 Scope 3 (Mt CO2e) | 287.6 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Largest Scope 3 category: Cat 11 Use of sold products 2025 | 257.78 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Largest Scope 3 category: Cat 11 Use of sold products 2024 | 251.4 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Intensity: Net carbon intensity (S1-3 incl. cat 11) (2023) | 66.52 | Equinor AR2025 | p21 | Found in source |
+| Report, Excel, deck | Equinor: Intensity: Net carbon intensity (S1-3 incl. cat 11) (2024) | 65.8 | Equinor AR2025 | p187 | Found in source |
+| Report, Excel, deck | Equinor: Intensity: Net carbon intensity (S1-3 incl. cat 11) (2025) | 64.94 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Intensity: Upstream CO2 intensity (operated) (2023) | 6.7 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Intensity: Upstream CO2 intensity (operated) (2024) | 6.23 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Intensity: Upstream CO2 intensity (operated) (2025) | 6.28 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Intensity: Share of energy production from renewables (2023) | 0.4 | Equinor AR2025 | p112 | Found in source (E1 section) |
+| Report, Excel, deck | Equinor: Intensity: Share of energy production from renewables (2024) | 0.6 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Intensity: Share of energy production from renewables (2025) | 0.8 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | Equinor: Biogenic CO2 2025 (Mt) | 0.02 | Equinor AR2025 | p113 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2024 Scope 1 (Mt CO2e) | 2.18 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2024 Scope 2 market-based (Mt CO2e) | 1.2 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2024 Scope 2 location-based (Mt CO2e) | 1.64 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2024 Scope 3 (Mt CO2e) | 8.17 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2025 Scope 1 (Mt CO2e) | 2.08 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2025 Scope 2 market-based (Mt CO2e) | 0.79 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2025 Scope 2 location-based (Mt CO2e) | 1.54 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: 2025 Scope 3 (Mt CO2e) | 7.68 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: Largest Scope 3 category: Cat 1 Purchased goods and services 2025 | 2.92 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel, deck | UPM: Largest Scope 3 category: Cat 1 Purchased goods and services 2024 | 2.97 | UPM AR2025 | p83 | Verified on E1 table page |
+| Report, Excel | UPM: Intensity: Total GHG (market-based) per net revenue (2023) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | UPM: Intensity: Total GHG (market-based) per net revenue (2024) | 1120 | UPM AR2025 | p84 | Found in source (E1 section) |
+| Report, Excel, deck | UPM: Intensity: Total GHG (market-based) per net revenue (2025) | 1090 | UPM AR2025 | p84 | Found in source (E1 section) |
+| Report, Excel, deck | UPM: Biogenic CO2 2025 (Mt) | 12.14 | UPM AR2025 | p84 | Found in source (E1 section) |
+| Report, Excel, deck | Stora Enso: 2024 Scope 1 (Mt CO2e) | 1.33 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: 2024 Scope 2 market-based (Mt CO2e) | 0.06 | Stora Enso AR2025 | p101 | Found in source (E1 section) |
+| Report, Excel, deck | Stora Enso: 2024 Scope 2 location-based (Mt CO2e) | 0.45 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: 2024 Scope 3 (Mt CO2e) | 4.4 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: 2025 Scope 1 (Mt CO2e) | 1.14 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: 2025 Scope 2 market-based (Mt CO2e) | 0.05 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: 2025 Scope 2 location-based (Mt CO2e) | 0.47 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: 2025 Scope 3 (Mt CO2e) | 4.48 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: Largest Scope 3 category: Cat 10 Processing of sold products 2025 | 1.84 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: Largest Scope 3 category: Cat 10 Processing of sold products 2024 | 1.79 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel | Stora Enso: Intensity: Total GHG (market-based) per net revenue (2023) | n/a |  |  | Not reported by the company; shown as n/a |
+| Report, Excel, deck | Stora Enso: Intensity: Total GHG (market-based) per net revenue (2024) | 636 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | Stora Enso: Intensity: Total GHG (market-based) per net revenue (2025) | 607 | Stora Enso AR2025 | p99 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2023 Scope 1 (Mt CO2e) | 9.947 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2023 Scope 2 market-based (Mt CO2e) | 1.157 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2023 Scope 2 location-based (Mt CO2e) | 0.829 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2023 Scope 3 (Mt CO2e) | 10.444 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2024 Scope 1 (Mt CO2e) | 9.479 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2024 Scope 2 market-based (Mt CO2e) | 1.26 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2024 Scope 2 location-based (Mt CO2e) | 0.806 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2024 Scope 3 (Mt CO2e) | 10.204 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2025 Scope 1 (Mt CO2e) | 9.839 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2025 Scope 2 market-based (Mt CO2e) | 0.896 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2025 Scope 2 location-based (Mt CO2e) | 0.806 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: 2025 Scope 3 (Mt CO2e) | 10.913 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Largest Scope 3 category: Cat 1 Purchased goods and services (iron ore, coal, alloys) 2025 | 6.501 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Largest Scope 3 category: Cat 1 Purchased goods and services (iron ore, coal, alloys) 2024 | 5.966 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Intensity: Scope 1-2 per tonne crude steel, Nordic iron-ore route (market-based) (2023) | 1.83 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Intensity: Scope 1-2 per tonne crude steel, Nordic iron-ore route (market-based) (2024) | 1.85 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Intensity: Scope 1-2 per tonne crude steel, Nordic iron-ore route (market-based) (2025) | 1.86 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Intensity: Scope 1-2 per tonne crude steel, US scrap route (market-based) (2023) | 0.51 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Intensity: Scope 1-2 per tonne crude steel, US scrap route (market-based) (2024) | 0.59 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report, Excel, deck | SSAB: Intensity: Scope 1-2 per tonne crude steel, US scrap route (market-based) (2025) | 0.48 | SSAB AR2025 | p57 | Found in source |
+| Report, Excel, deck | SSAB: Biogenic CO2 2025 (Mt) | 0.011 | SSAB AR2025 | p84 | Verified on E1 table page |
+| Report 2.2, App. B | GWP basis per company | see Appendix B | Fortum p64, Vattenfall p127, Ørsted p80, Equinor p115 and p319, Stora Enso p97, UPM p82 | various | Verified |
+| Report 3.3, App. B | Share of Scope 1 under EU ETS, 2025 | 49% to 99.8% | E1-6 tables (Neste p111, Fortum p62, Vattenfall p93, Ørsted p78, Statkraft p79, Equinor p113, Stora Enso p97, SSAB p84); UPM derived from p83 | various | Verified; UPM share is author's calculation |
+| Report 3.2, App. B | Scope 3 primary-data share | Vattenfall 96%, Neste 74.7%, Equinor 2%, SSAB about 3% | Vattenfall p93, Neste p112, Equinor p114, SSAB p84 | various | Verified |
+| Report 3.2, App. B | Scope 3 categories reported (Figure 21) | 9 x 15 grid | E1-6 tables: Neste p111, Fortum p62, Vattenfall p93, Ørsted p78, Statkraft p79, Equinor p113, UPM p83-84, Stora Enso p98, SSAB p84 | various | Verified; 'no reason found' means none in the E1 section |
+| Report 4.1 | Neste electricity covered by guarantees of origin, 2025 | 90.7% | Neste AR2025 | p112 | Verified |
+| Report 4.1 | Neste Scope 1 share in EU ETS (model input) | 94% | Neste AR2025 | p111 | Verified |
+| Report 4.1 | Neste 2019 base year Scope 1+2 | 3.52 Mt | Neste AR2025 | p107 | Verified |
+| Report 4.1 | Neste Scope 1+2 2025 (model start) | 3.08 Mt | Neste AR2025 (2.669 + 0.412) | p111 | Verified |
+| Report 4 | Abatement option costs, potentials, lead times, ETS price path, Rotterdam +0.25 Mt | Table 6 | Author's assumptions informed by DEA, IEA, IEAGHG |  | Modelling assumption |
+| Report 4.2-4.3, deck | Model results (2030 1.76 to 2.32 Mt, 2040 0.72 Mt, capex EUR 3.4 bn, -44% best case, GO share 63%) | Tables 7-8 | Author's model (results.json, sensitivity.json, go_sensitivity.json) |  | Model output |
+| Report 3.4 | Neste revised targets -24/-50/-80% vs 2019 |  | Neste press release 15 Dec 2025 |  | Verified |
+| Report 3.4 | Equinor NCI ambition changes (Feb 2025, June 2026) |  | Equinor CMU 2025; CMD press release 16 June 2026 |  | Verified |
+| Report 3.4 | Equinor NCI 64.9 g/MJ in 2025 vs 67.4 in 2019 | -4% | Equinor AR2025 | p105 | Verified |
+| Report 5 | LCA inventory values (52 kWh/kg H2, 1.1 kWh/kg synthesis, 0.15 kWh/kg CO2, 3 g/MJ other) | Table 10 | IEA, DEA, Dahiru et al.; other inputs is author's assumption |  | Literature value / assumption |
+| Report 5 | Wind electricity 11 g CO2e/kWh |  | IPCC AR5 WGIII Annex III (Schlömer et al. 2014) |  | Literature value |
+| Report 5 | Finnish grid 2025: mean 63.3 g/kWh, percentiles, 35,040 intervals |  | Energy-Charts API, Fraunhofer ISE (CC BY 4.0) |  | Downloaded data; author's calculation |
+| Report 5.2 | Electricity Maps Finland 2025: 66.4 g/kWh flow-traced, 72.8 production-based |  | Electricity Maps |  | Cross-check value |
+| Report 5 | Diesel 94, HVO default 16, typical 11 g CO2e/MJ; 40% processing mark-up in defaults |  | RED II Annex V |  | Regulatory value |
+| Report 5 | RFNBO threshold 28.2 g CO2e/MJ (70% saving vs 94) |  | RED III; DA 2023/1185 |  | Regulatory value |
+| Report 5.4, abstract, deck, LinkedIn | Grid counts as fully renewable below 18 g CO2eq/MJ with PPAs and correlation | Art 4(2) | Delegated Regulation (EU) 2023/1184 | Art 4(2) | Verified on EUR-Lex text |
+| Report 5.4 | Monthly matching to 2029, hourly from 2030; EUR 20/MWh or 0.36 x EUA hours count as matched | Art 6 | Delegated Regulation (EU) 2023/1184 | Art 6 | Verified on EUR-Lex text |
+| Report 5.4 | Finland meets the 18 g condition |  | Fortum article, October 2024 |  | Company statement (secondary) |
+| Report 5.4, table 11 | Regulatory e-methanol result about 3 g CO2e/MJ | 3.0 | Author's calculation: electricity at zero under DA 2023/1185, other inputs 3 g/MJ |  | Author's calculation (indicative) |
+| Report 5.5 | Hydrogen GWP100 11.6; leakage 1 to 3% adds 1.1 to 3.4 g/MJ |  | Sand et al. (2023); leakage rates are author's assumption |  | Literature value / assumption |
+| Report 5.5 | Dahiru et al. 3.6 and 26.7 g CO2e/MJ; Matzen and Demirel 82 to 86% |  | Cited papers |  | Literature value |
+| Report 1.1 | Nordea Crossing 1.5°C: about 330 companies, Scope 3 97%, 1.7°C |  | Nordea, 29 Oct 2026 |  | Verified on web page |
+| Report 1.1 | CCRM 2025: 55 companies |  | NewClimate Institute, July 2025 |  | Verified on web page |
+| Report 1.1 | Deloitte Finland 2026: 22 companies, 180+ data points |  | Deloitte Finland, 4 Nov 2026 |  | Verified on web page |
+| Report 1.1 | Straub et al.: ten assessment methods |  | Research Square preprint 2025 |  | Verified on preprint |
+| Report 2.1 | Revised ESRS adopted 3 July 2026, applies from FY2027 |  | DR (EU) 2026/1563; EY and Deloitte summaries |  | Verified |
+| Report 3.5 | Scorecard points and weight sensitivity | Table 5 | Author's assessment |  | Author's judgement |
+| Report 6 | Overall and within-sector ranking | Table 13 | Author's assessment |  | Author's judgement |
+| Report 3.1-3.3 | Percentage changes, shares and the 32.6 Mt Scope 1+2 sum |  | Calculated from the reported values above |  | Author's calculation |
+| Report 3.4 | Vattenfall totals 23.5 Mt (Q4), 23.72 Mt and 18.91 Mt (targets page), 25.9 Mt incl. 2.4 Mt |  | Vattenfall Q4 2025 report and targets page |  | Found in source (web) |
+| Report 3.6 | Avoided emissions: Neste 14.2 Mt, Stora Enso 14.6 Mt; carbon credits 0.6 Mt Vattenfall |  | Neste AR p36; Stora Enso AR; Vattenfall AR |  | Found in source; not netted |
+| LinkedIn pack | Ørsted Scope 1 184,732 t, Scope 3 8,812,092 t, total 8,997,560 t |  | Ørsted AR2025 | p78 | Verified |
+| LinkedIn pack | SSAB 9,839 / 896 / 10,912 kt, total 21,647 kt |  | SSAB AR2025 (printed pp 82-83) | p84 | Verified |
+
+201 entries. Verified on E1 table page: 131; Found in source (E1 section): 14; Verified: 12; Found in source: 11; Not reported by the company; shown as n/a: 8; Verified on web page: 3; Literature value / assumption: 2; Literature value: 2; Regulatory value: 2; Verified on EUR-Lex text: 2; Author's judgement: 2; Verified; UPM share is author's calculation: 1; Verified; 'no reason found' means none in the E1 section: 1; Modelling assumption: 1; Model output: 1; Downloaded data; author's calculation: 1; Cross-check value: 1; Company statement (secondary): 1; Author's calculation (indicative): 1; Verified on preprint: 1; Author's calculation: 1; Found in source (web): 1; Found in source; not netted: 1.

@@ -1,0 +1,35 @@
+[
+ {
+  "budget": 150,
+  "e2030": 2.675,
+  "e2035": 1.76,
+  "e2040": 1.57,
+  "capex": 1170,
+  "met": false,
+  "porvoo": {
+   "Porvoo crude-to-renewables conversion": null
+  }
+ },
+ {
+  "budget": 250,
+  "e2030": 2.675,
+  "e2035": 1.76,
+  "e2040": 0.72,
+  "capex": 3384,
+  "met": false,
+  "porvoo": {
+   "Porvoo crude-to-renewables conversion": 2040
+  }
+ },
+ {
+  "budget": 350,
+  "e2030": 2.675,
+  "e2035": 1.76,
+  "e2040": 0.72,
+  "capex": 3384,
+  "met": false,
+  "porvoo": {
+   "Porvoo crude-to-renewables conversion": 2040
+  }
+ }
+]

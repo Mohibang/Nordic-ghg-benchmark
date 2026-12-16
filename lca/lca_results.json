@@ -1,0 +1,126 @@
+{
+ "kwh_per_mj": 0.5744583568834559,
+ "kwh_per_kg": 11.431721301980772,
+ "grid_mean": 63.32882420091324,
+ "grid_pct": [
+  41.8,
+  50.1,
+  57.6,
+  69.1,
+  108.0
+ ],
+ "n_intervals": 35040,
+ "flex": {
+  "1.0": 63.32882420091324,
+  "0.8": 54.877693350456624,
+  "0.6": 51.10047564687975,
+  "0.4": 47.831992009132414,
+  "0.2": 44.009646118721456
+ },
+ "cases": {
+  "Fossil diesel (RED II comparator)": 94.0,
+  "HVO, waste cooking oil (RED II default)": 16.0,
+  "HVO, waste cooking oil (RED II typical)": 11.0,
+  "e-methanol, onshore wind PPA (11 g/kWh)": 9.319041925718015,
+  "e-methanol, Finnish grid, flexible (40% of hours)": 30.4774875360288,
+  "e-methanol, Finnish grid, baseload": 39.37977229381786,
+  "e-methanol, wind PPA, fossil CO2 source": 78.34394170551589
+ },
+ "contribution": {
+  "Electrolysis": 5.5935882353968385,
+  "Synthesis, compression, distillation": 0.6080402010050252,
+  "CO2 capture": 0.11741348931615103,
+  "Plant, water, catalysts, distribution": 3.0,
+  "Combustion (biogenic CO2)": 0.0
+ },
+ "sens": {
+  "wind": {
+   "base": 9.319041925718015,
+   "rows": [
+    [
+     "Electrolyser energy use (48 to 58 kWh/kg H2)",
+     8.888765907610566,
+     9.964455952879188
+    ],
+    [
+     "Synthesis electricity (0.8 to 1.6 kWh/kg)",
+     9.153212779989373,
+     9.595423835265754
+    ],
+    [
+     "Capture electricity (0.08 to 0.30 kWh/kg CO2)",
+     9.264248964037145,
+     9.436455415034166
+    ],
+    [
+     "Other inputs (2 to 6 g/MJ)",
+     8.319041925718015,
+     12.319041925718015
+    ],
+    [
+     "Electricity intensity (wind 7 to 15 g/kWh)",
+     7.021208498184191,
+     11.616875353251839
+    ]
+   ]
+  },
+  "grid": {
+   "base": 39.37977229381786,
+   "rows": [
+    [
+     "Electrolyser energy use (48 to 58 kWh/kg H2)",
+     36.90260190212735,
+     43.095527881353625
+    ],
+    [
+     "Synthesis electricity (0.8 to 1.6 kWh/kg)",
+     38.42506640134178,
+     40.97094878127799
+    ],
+    [
+     "Capture electricity (0.08 to 0.30 kWh/kg CO2)",
+     39.06432012675102,
+     40.0557412232468
+    ],
+    [
+     "Other inputs (2 to 6 g/MJ)",
+     38.37977229381786,
+     42.37977229381786
+    ],
+    [
+     "Electricity intensity (5th to 95th percentile hour)",
+     27.012359317728457,
+     65.04150254341323
+    ]
+   ]
+  }
+ },
+ "mc": {
+  "wind": [
+   7.495771139453078,
+   10.494605982244236,
+   13.561340609988525
+  ],
+  "wind_p_below_hvo": 1.0,
+  "wind_p_below_rfnbo": 1.0,
+  "wind_p_below_hvo_typ": 0.60385,
+  "grid": [
+   37.787545703058576,
+   41.496910779975536,
+   45.21720573867134
+  ],
+  "grid_p_below_hvo": 0.0,
+  "grid_p_below_rfnbo": 0.0,
+  "grid_p_below_hvo_typ": 0.0
+ },
+ "breakeven": {
+  "vs_hvo_default": 22.630012853372754,
+  "vs_hvo_typical": 13.926161755921694,
+  "rfnbo": 43.867409531153335,
+  "vs_diesel": 158.41008997360927
+ },
+ "share_below": {
+  "hvo_default": 0.0,
+  "rfnbo": 0.08647260273972603
+ }
+}

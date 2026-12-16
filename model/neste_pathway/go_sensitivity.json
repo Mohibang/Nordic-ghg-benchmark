@@ -1,0 +1,48 @@
+{
+ "current": {
+  "emissions": {
+   "2030": 2.675,
+   "2035": 1.76,
+   "2040": 1.13
+  },
+  "shortfall": {
+   "2030": 0.0,
+   "2035": 0.0,
+   "2040": 0.426
+  },
+  "capex": 3749,
+  "npv": 491.5,
+  "online": {
+   "Energy efficiency programme": 2026,
+   "Electrolytic H2, 120 MW": null,
+   "Electrolytic H2, 300 MW": 2030,
+   "Electrified process heat": 2029,
+   "CCS on hydrogen units": 2040,
+   "Porvoo crude-to-renewables conversion": 2035
+  }
+ },
+ "original": {
+  "emissions": {
+   "2030": 2.38,
+   "2035": 1.63,
+   "2040": 1.13
+  },
+  "shortfall": {
+   "2030": 0.62,
+   "2035": 0.0,
+   "2040": 0.426
+  },
+  "capex": 3630,
+  "npv": 693.3,
+  "online": {
+   "Energy efficiency programme": 2026,
+   "Electrolytic H2, 120 MW": 2030,
+   "Electrolytic H2, 300 MW": 2030,
+   "Electrified process heat": 2028,
+   "CCS on hydrogen units": null,
+   "Porvoo crude-to-renewables conversion": 2035
+  }
+ },
+ "base_RE_2030": 0.41,
+ "base_total_abate_2030": 0.655
+}
