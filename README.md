@@ -28,11 +28,11 @@ I read the 2025 annual and sustainability reports (CSRD / ESRS E1) of nine Nordi
 | Fortum | Energy | 12.1 | -6.0% | -35.4% | 93% | 93% |
 | Vattenfall | Energy | 23.2 | -5.7% | +3.1% | 85% | 93% |
 | Ørsted | Energy | 9.0 | +10.5% | -74.7% | 98% | 100% |
-| Statkraft | Energy | 6.0 | +7.5% | +1.6% | 80% | 57% |
-| Equinor | Energy | 296.7 | +2.7% | -8.2% | 97% | 67% (validation n/a) |
+| Statkraft | Energy | 6.0 | +7.5% | +1.6% | 80% | 64% |
+| Equinor | Energy | 296.7 | +2.7% | -8.2% | 97% | 58% (validation n/a) |
 | UPM | Forest | 10.6 | -8.7% | -15.1% | 73% | 71% |
 | Stora Enso | Forest | 5.7 | -2.1% | -14.4% | 79% | 71% |
-| SSAB | Steel | 21.6 | +3.4% | 0.0% | 50% | 79% |
+| SSAB | Steel | 21.6 | +3.4% | 0.0% | 50% | 86% |
 
 1. **Scope 3 is 50 to 98% of every footprint.** For most energy companies one category, the use of sold products, dominates.
 2. **Coal exit is the biggest operational lever.** Ørsted cut Scope 1 by 75% and Fortum by 44%. Neste, Vattenfall and Statkraft saw their own emissions rise.

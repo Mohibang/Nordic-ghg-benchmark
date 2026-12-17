@@ -122,8 +122,8 @@ for row in tg.iter_rows(min_row=2):
 widths(tg,[12,34,40,38,14,22,32,40])
 
 # 6b Scorecard
-SC={"Neste":[2,2,2,None,0,1,1],"Fortum":[2,2,2,2,2,1,2],"Vattenfall":[2,2,1,2,2,2,2],"Orsted":[2,2,2,2,2,2,2],"Statkraft":[2,1,2,0,0,1,2],
-    "Equinor":[2,2,1,None,0,1,2],"UPM":[1,1,2,1,1,2,2],"Stora Enso":[2,1,1,1,2,2,1],"SSAB":[2,1,2,2,2,0,2]}
+SC={"Neste":[2,2,2,None,0,1,1],"Fortum":[2,2,2,2,2,1,2],"Vattenfall":[2,2,1,2,2,2,2],"Orsted":[2,2,2,2,2,2,2],"Statkraft":[2,2,2,0,0,1,2],
+    "Equinor":[2,1,1,None,0,1,2],"UPM":[1,1,2,1,1,2,2],"Stora Enso":[2,1,1,1,2,2,1],"SSAB":[2,2,2,2,2,0,2]}
 CR=["Full CO2e reported","Scope 3 completeness","Boundary clarity","Externally validated targets","Absolute Scope 3 target","On track (all near-term targets, linear path)","Restatements explained"]
 sc=wb.create_sheet("Scorecard")
 header(sc,1,["Criterion"]+[c["name"] for c in COMPANIES])
@@ -241,7 +241,7 @@ widths(so,[12,120])
 # 9 Reporting basis
 rb=wb.create_sheet("Reporting_Basis")
 header(rb,1,["Company","GWP basis","Page","Scope 1 in EU ETS 2025 (%)","Page","Scope 3 data quality","Base year and restatements"]+[f"S3 cat {i}" for i in range(1,16)])
-LBL={"R":"Reported","X":"Excluded, reason given","":"Not reported"}
+LBL={"R":"Reported","X":"Excluded as not relevant or immaterial","":"Not reported, data or assessment pending"}
 for c in COMPANIES:
     m=c["meta"]; rb.append([c["name"],m["gwp"],m["gwp_p"],m["ets"],m["ets_p"],m["prim"],m["rebase"]]+[LBL[m["s3"][i]] for i in range(1,16)])
 for row in rb.iter_rows(min_row=2):

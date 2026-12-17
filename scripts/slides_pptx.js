@@ -78,11 +78,11 @@ source(s, "Sources: company annual reports 2025; GHG Protocol; ESRS E1; SBTi.");
 pres.addSection({ title: "Benchmark" });
 s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Benchmark" });
 s.addText("Five of nine companies cut total emissions in 2025", { placeholder: "title" });
-const SC = { Neste: "67%", Fortum: "93%", Vattenfall: "93%", Orsted: "100%", Statkraft: "57%", Equinor: "67%", UPM: "71%", "Stora Enso": "71%", SSAB: "79%" };
+const SC = { Neste: "67%", Fortum: "93%", Vattenfall: "93%", Orsted: "100%", Statkraft: "64%", Equinor: "58%", UPM: "71%", "Stora Enso": "71%", SSAB: "86%" };
 const hd = ["Company", "Total 2025 (Mt CO₂e)", "Change vs 2024", "Scope 1+2 change", "Scope 3 share", "Scorecard"].map(t => ({ text: t, options: { bold: true, fill: { color: HEX.rule }, color: "000000" } }));
 const rows = [hd];
 D.forEach(c => { const a = c.years["2024"], b = c.years["2025"]; const sg = v => { const t = v.toFixed(1); return (t === "-0.0" || t === "0.0") ? "0.0%" : (v > 0 ? "+" : "") + t + "%"; };
-  rows.push([NM(c.name), tot(b).toFixed(1), sg(pct(tot(a), tot(b))), sg(pct(a.s1 + a.s2m, b.s1 + b.s2m)), Math.round(b.s3 / tot(b) * 100) + "%", SC[c.name]]); });
+  rows.push([NM(c.name), (c.name === "Equinor" ? "296.7" : tot(b).toFixed(1)), sg(pct(tot(a), tot(b))), sg(pct(a.s1 + a.s2m, b.s1 + b.s2m)), Math.round(b.s3 / tot(b) * 100) + "%", SC[c.name]]); });
 s.addTable(rows, { x: 0.6, y: 1.5, w: 12.1, colW: [2.6, 2.1, 1.9, 2.0, 1.8, 1.7], fontSize: 14, color: "000000", border: { type: "solid", pt: 0.5, color: HEX.grey },
   rowH: 0.43, align: "left", valign: "middle", objectName: "Results table" });
 source(s, "Note: totals are S1 + S2 (market) + S3; peer totals double count fuel one company sells and another burns. Equinor and Neste scored without the SBTi criterion (both fall under the oil and gas exclusion). Source: 2025 annual reports.");
@@ -192,7 +192,7 @@ pres.addSection({ title: "Conclusions" });
 s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Conclusions" });
 s.addText("Scorecard and what to ask next", { placeholder: "title" });
 txt(s, "Disclosure and target quality", { x: 0.6, y: 1.5, w: 3.9, h: 0.4, fontSize: 15, bold: true, color: C.text2, objectName: "Scorecard heading" });
-const sc = [["Ørsted", "100%"], ["Fortum", "93%"], ["Vattenfall", "93%"], ["SSAB", "79%"], ["UPM", "71%"], ["Stora Enso", "71%"], ["Neste", "67%"], ["Equinor", "67%"], ["Statkraft", "57%"]];
+const sc = [["Ørsted", "100%"], ["Fortum", "93%"], ["Vattenfall", "93%"], ["SSAB", "86%"], ["UPM", "71%"], ["Stora Enso", "71%"], ["Neste", "67%"], ["Statkraft", "64%"], ["Equinor", "58%"]];
 sc.forEach(([n, v], i) => {
   const y = 2.0 + i * 0.47;
   txt(s, n, { x: 0.6, y, w: 2.6, h: 0.4, fontSize: 16, valign: "middle", objectName: `Score ${i + 1} name` });

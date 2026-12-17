@@ -77,22 +77,22 @@
     "prim_p": "p112",
     "s3": {
      "1": "R",
-     "2": "",
+     "2": "X",
      "3": "R",
      "4": "R",
      "5": "R",
-     "6": "",
-     "7": "",
-     "8": "",
+     "6": "X",
+     "7": "X",
+     "8": "X",
      "9": "R",
-     "10": "",
+     "10": "X",
      "11": "R",
      "12": "R",
-     "13": "",
-     "14": "",
+     "13": "X",
+     "14": "X",
      "15": "R"
     },
-    "s3_p": "p111",
+    "s3_p": "p111, reasons p113",
     "rebase": "Baselines compared with earlier years for major changes; no recalculation threshold stated (p107)"
    }
   },
@@ -279,15 +279,15 @@
      "6": "R",
      "7": "R",
      "8": "R",
-     "9": "",
-     "10": "",
+     "9": "X",
+     "10": "X",
      "11": "R",
      "12": "R",
-     "13": "",
-     "14": "",
+     "13": "X",
+     "14": "X",
      "15": "R"
     },
-    "s3_p": "p93",
+    "s3_p": "p93, reasons p128",
     "rebase": "2030 total target shown as 18.2 Mt (report) and 18.91 Mt (targets page) after a baseline update"
    }
   },
@@ -375,16 +375,16 @@
      "5": "R",
      "6": "R",
      "7": "R",
-     "8": "",
+     "8": "X",
      "9": "R",
-     "10": "",
+     "10": "X",
      "11": "R",
-     "12": "",
-     "13": "",
-     "14": "",
-     "15": ""
+     "12": "X",
+     "13": "X",
+     "14": "X",
+     "15": "X"
     },
-    "s3_p": "p78",
+    "s3_p": "p78, reasons p80",
     "rebase": "Scope 1-2 intensity base year moved from 2006 to 2018 at SBTi validation (p76); 2024 Scope 3 restated (p78)"
    }
   },
@@ -439,7 +439,7 @@
    "gaps": [
     "Company states it has no transition plan fully aligned with ESRS and no absolute 2030 targets",
     "Scope 3 rose 9% in 2025, mainly in cat 11 (use of sold products), which rose from 0.46 to 1.61 Mt. The report splits the 2025 figure into sold assets (1.17 Mt, linked to the sale of the district heating business) and gas for gas-fired peaking plants (0.43 Mt) but does not explain how the sale is calculated",
-    "Six of the 15 Scope 3 categories are reported; the other nine are not included, most of them assessed as not material",
+    "Six of the 15 Scope 3 categories are reported; the other nine are excluded with a reason given for each (p79)",
     "Biogenic CO2 from biomass plants (0.55 Mt) sits outside Scope 1"
    ],
    "biogenic": 0.549,
@@ -545,21 +545,21 @@
     "s3": {
      "1": "R",
      "2": "R",
-     "3": "",
+     "3": "X",
      "4": "R",
-     "5": "",
-     "6": "",
-     "7": "",
-     "8": "",
+     "5": "X",
+     "6": "X",
+     "7": "X",
+     "8": "X",
      "9": "",
      "10": "R",
      "11": "R",
      "12": "R",
-     "13": "",
-     "14": "",
+     "13": "X",
+     "14": "X",
      "15": "R"
     },
-    "s3_p": "p113",
+    "s3_p": "p113, reasons p114",
     "rebase": "Targets and baselines adjusted for a 2025 operational-control boundary change (p107)"
    }
   },
@@ -614,7 +614,7 @@
    "gaps": [
     "Scope 1-2 counted as fossil CO2 only, not full CO2e (CH4/N2O excluded)",
     "Upstream transport (cat 4) rose 8% in 2025 and is above its 2018 base-year level",
-    "Scope 3 categories 9, 11, 12 largely not quantified",
+    "Scope 3 categories 9 and 12 excluded because of limited data and influence (p84)",
     "Forest carbon sink (-1.9 Mt) reported alongside but not netted, so it is kept separate"
    ],
    "biogenic": 12.14,
@@ -635,10 +635,10 @@
      "6": "R",
      "7": "R",
      "8": "X",
-     "9": "X",
+     "9": "",
      "10": "R",
      "11": "X",
-     "12": "X",
+     "12": "",
      "13": "X",
      "14": "X",
      "15": "X"
@@ -708,7 +708,7 @@
     "gwp_p": "p97",
     "ets": 49,
     "ets_p": "p97",
-    "prim": "Share of primary data not quantified (p98)",
+    "prim": "About 12% of Scope 3 from primary data (p98)",
     "prim_p": "p98",
     "s3": {
      "1": "R",
@@ -795,7 +795,7 @@
    "gaps": [
     "Almost no reduction yet: 2025 total above 2024 (+3.4%)",
     "Scope 3 change partly from a new emission factor system, which hurts comparability",
-    "Categories 9, 11 and 12 not reported",
+    "Categories 9 and 11 to 15 assessed as not material and not reported (p83)",
     "Raahe (Finland) transformation timing not fixed"
    ],
    "biogenic": 0.011,
@@ -816,15 +816,15 @@
      "6": "R",
      "7": "R",
      "8": "R",
-     "9": "",
+     "9": "X",
      "10": "R",
-     "11": "",
-     "12": "",
-     "13": "",
-     "14": "",
-     "15": ""
+     "11": "X",
+     "12": "X",
+     "13": "X",
+     "14": "X",
+     "15": "X"
     },
-    "s3_p": "p84",
+    "s3_p": "p84, reasons p83",
     "rebase": "New Scope 3 data system changed emission factors in 2025; base-year recalculation not stated"
    }
   }

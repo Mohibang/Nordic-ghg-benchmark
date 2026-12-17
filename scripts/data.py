@@ -64,7 +64,7 @@ COMPANIES = [
               "Biochemicals (Leuna) and biofuels substituting fossil products"],
       gaps=["Scope 1-2 counted as fossil CO2 only, not full CO2e (CH4/N2O excluded)",
             "Upstream transport (cat 4) rose 8% in 2025 and is above its 2018 base-year level",
-            "Scope 3 categories 9, 11, 12 largely not quantified",
+            "Scope 3 categories 9 and 12 excluded because of limited data and influence (p84)",
             "Forest carbon sink (-1.9 Mt) reported alongside but not netted, so it is kept separate"],
       biogenic=12.14, sbti_ok=True),
  dict(name="Stora Enso", country="Finland/Sweden", sector="Forest industry / packaging",
@@ -174,7 +174,7 @@ COMPANIES = [
               "Supplier engagement on construction materials (capital goods -36%)"],
       gaps=["Company states it has no transition plan fully aligned with ESRS and no absolute 2030 targets",
             "Scope 3 rose 9% in 2025, mainly in cat 11 (use of sold products), which rose from 0.46 to 1.61 Mt. The report splits the 2025 figure into sold assets (1.17 Mt, linked to the sale of the district heating business) and gas for gas-fired peaking plants (0.43 Mt) but does not explain how the sale is calculated",
-            "Six of the 15 Scope 3 categories are reported; the other nine are not included, most of them assessed as not material",
+            "Six of the 15 Scope 3 categories are reported; the other nine are excluded with a reason given for each (p79)",
             "Biogenic CO2 from biomass plants (0.55 Mt) sits outside Scope 1"],
       biogenic=0.549, sbti_ok=True),
  dict(name="SSAB", country="Sweden/Finland", sector="Steel",
@@ -197,7 +197,7 @@ COMPANIES = [
               "Supplier-specific data and low-carbon inputs for Scope 3"],
       gaps=["Almost no reduction yet: 2025 total above 2024 (+3.4%)",
             "Scope 3 change partly from a new emission factor system, which hurts comparability",
-            "Categories 9, 11 and 12 not reported",
+            "Categories 9 and 11 to 15 assessed as not material and not reported (p83)",
             "Raahe (Finland) transformation timing not fixed"],
       biogenic=0.011, sbti_ok=True),
 ]
@@ -227,27 +227,27 @@ COMPANIES.sort(key=lambda c:_order.index(c["name"]))
 SECTOR={"Neste":"Energy","Fortum":"Energy","Vattenfall":"Energy","Orsted":"Energy","Statkraft":"Energy","Equinor":"Energy","UPM":"Industry","Stora Enso":"Industry","SSAB":"Industry"}
 
 # Per-company disclosure metadata from the 2025 annual reports (PDF page numbers).
-# s3: R = reported, X = excluded with a stated reason (not material / not relevant / n.a.), "" = not reported, no reason found
+# s3: R = reported, X = excluded as not relevant, immaterial or covered elsewhere, "" = not reported because data or assessment is pending (company's own explanation)
 def _s3(rep,exc=()):
     return {i:("R" if i in rep else ("X" if i in exc else "")) for i in range(1,16)}
 META={
  "Neste":dict(gwp="Not stated",gwp_p="",ets=94,ets_p="p111",prim="74.7% of Scope 3 from supplier or partner data (2025)",prim_p="p112",
-   s3=_s3({1,3,4,5,9,11,12,15}),s3_p="p111",rebase="Baselines compared with earlier years for major changes; no recalculation threshold stated (p107)"),
+   s3=_s3({1,3,4,5,9,11,12,15},{2,6,7,8,10,13,14}),s3_p="p111, reasons p113",rebase="Baselines compared with earlier years for major changes; no recalculation threshold stated (p107)"),
  "Fortum":dict(gwp="AR6",gwp_p="p64",ets=96,ets_p="p62",prim="Not quantified; primary data for categories 3 and 11 (p64)",prim_p="p64",
    s3=_s3(set(range(1,16))),s3_p="p62",rebase="2023 base year recalculated in 2024 after an inventory update (p237)"),
  "Vattenfall":dict(gwp="AR6",gwp_p="p127",ets=99.8,ets_p="p93",prim="96% of Scope 3 from primary data",prim_p="p93",
-   s3=_s3({1,2,3,4,5,6,7,8,11,12,15}),s3_p="p93",rebase="2030 total target shown as 18.2 Mt (report) and 18.91 Mt (targets page) after a baseline update"),
+   s3=_s3({1,2,3,4,5,6,7,8,11,12,15},{9,10,13,14}),s3_p="p93, reasons p128",rebase="2030 total target shown as 18.2 Mt (report) and 18.91 Mt (targets page) after a baseline update"),
  "Orsted":dict(gwp="AR6",gwp_p="p80",ets=71,ets_p="p78",prim="Not quantified",prim_p="",
-   s3=_s3({1,2,3,4,5,6,7,9,11}),s3_p="p78",rebase="Scope 1-2 intensity base year moved from 2006 to 2018 at SBTi validation (p76); 2024 Scope 3 restated (p78)"),
+   s3=_s3({1,2,3,4,5,6,7,9,11},{8,10,12,13,14,15}),s3_p="p78, reasons p80",rebase="Scope 1-2 intensity base year moved from 2006 to 2018 at SBTi validation (p76); 2024 Scope 3 restated (p78)"),
  "Statkraft":dict(gwp="Not stated",gwp_p="",ets=90.1,ets_p="p79",prim="Not quantified",prim_p="",
    s3=_s3({1,2,3,11,12,15},{4,5,6,7,8,9,10,13,14}),s3_p="p79",rebase="No base year (intensity ceiling); 2024 Scope 1 adjusted for biomass (p79)"),
  "Equinor":dict(gwp="AR6 (glossary p319 cites AR5)",gwp_p="p115",ets=64,ets_p="p113",prim="2% of Scope 3 from primary data",prim_p="p114",
-   s3=_s3({1,2,4,10,11,12,15}),s3_p="p113",rebase="Targets and baselines adjusted for a 2025 operational-control boundary change (p107)"),
+   s3=_s3({1,2,4,10,11,12,15},{3,5,6,7,8,13,14}),s3_p="p113, reasons p114",rebase="Targets and baselines adjusted for a 2025 operational-control boundary change (p107)"),
  "UPM":dict(gwp="IPCC values, version not stated",gwp_p="p82",ets=75,ets_p="p83 (1.55 of 2.08 Mt, author's calculation)",prim="40% of logistics data from suppliers; 99% primary data for main raw materials (p81, p84)",prim_p="p81, p84",
-   s3=_s3({1,2,3,4,5,6,7,10},{8,9,11,12,13,14,15}),s3_p="p83-84",rebase="Not stated"),
- "Stora Enso":dict(gwp="AR4",gwp_p="p97",ets=49,ets_p="p97",prim="Share of primary data not quantified (p98)",prim_p="p98",
+   s3=_s3({1,2,3,4,5,6,7,10},{8,11,13,14,15}),s3_p="p83-84",rebase="Not stated"),
+ "Stora Enso":dict(gwp="AR4",gwp_p="p97",ets=49,ets_p="p97",prim="About 12% of Scope 3 from primary data (p98)",prim_p="p98",
    s3=_s3({1,3,4,10},{2,5,6,7,8,11,12,13,14,15}),s3_p="p98",rebase="Comparatives revised for new data and method (p99)"),
  "SSAB":dict(gwp="Not stated",gwp_p="",ets=92,ets_p="p84",prim="About 3% of Scope 3 from supplier-specific data",prim_p="p84",
-   s3=_s3({1,2,3,4,5,6,7,8,10}),s3_p="p84",rebase="New Scope 3 data system changed emission factors in 2025; base-year recalculation not stated"),
+   s3=_s3({1,2,3,4,5,6,7,8,10},{9,11,12,13,14,15}),s3_p="p84, reasons p83",rebase="New Scope 3 data system changed emission factors in 2025; base-year recalculation not stated"),
 }
 for c in COMPANIES: c["meta"]=META[c["name"]]

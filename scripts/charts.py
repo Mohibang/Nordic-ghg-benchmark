@@ -68,7 +68,7 @@ ax.grid(which="minor",color="#7F7F7F",lw=.5); ax.tick_params(which="minor",lengt
 for s in ax.spines.values(): s.set_visible(True)
 ax.set_xlabel("Scope 3 category (GHG Protocol)")
 from matplotlib.patches import Patch
-ax.legend(handles=[Patch(fc=C1,label="Quantified and reported"),Patch(fc="#C8C8C8",ec="#7F7F7F",label="Excluded with a stated reason"),Patch(fc="white",ec="#7F7F7F",label="Not reported, no reason found")],
+ax.legend(handles=[Patch(fc=C1,label="Quantified and reported"),Patch(fc="#C8C8C8",ec="#7F7F7F",label="Excluded as not relevant or immaterial"),Patch(fc="white",ec="#7F7F7F",label="Not reported yet, data pending")],
           fontsize=7,frameon=False,ncol=3,loc="upper center",bbox_to_anchor=(.45,-.17))
 ax.set_title("Scope 3 categories reported in the 2025 E1-6 disclosures",loc="left",fontweight="bold")
 save(f,"s3_coverage.png")
