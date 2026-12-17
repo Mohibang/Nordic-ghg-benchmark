@@ -23,7 +23,7 @@ ASSUMPTIONS = {
  "Electrolytic H2, 120 MW":                ("bin",  0.15, 250,  150, 2028, 2,    "S1", ["smr", "porvoo"]),
  "Electrolytic H2, 300 MW":                ("bin",  0.35, 550,  140, 2030, 3,    "S1", ["smr", "porvoo"]),
  "Electrified process heat":               ("cont", 0.40, 900,  60,  2028, 0.10, "S1", ["porvoo"]),
- "CCS on hydrogen units":                  ("bin",  0.60, 500,  70,  2031, 3,    "S1", ["smr", "porvoo"]),
+ "CCS on hydrogen units":                  ("bin",  0.36, 300,  70,  2031, 3,    "S1", ["smr", "porvoo"]),   # 0.36 Mt/yr = capture size of Neste SHARC plan
  "Porvoo crude-to-renewables conversion":  ("bin",  1.20, 2500, 0,   2033, 4,    "S1", ["porvoo"]),
 }
 # shared pools (Mt/yr): fossil hydrogen production (SMR) emissions, and all Porvoo site Scope 1 emissions
@@ -105,6 +105,9 @@ def solve(target_key, capex_cap=None, A=None):
            "online": {o: next((y for y in YEARS if pe.value(m.on[o, y]) > 0.5 or pe.value(m.cap[o, y]) > 1e-4), None) for o in O}}
 
 def variant(field, factor=None, shift=None):
+    if field == "ccs_earlier":
+        A = {k: list(v) for k, v in ASSUMPTIONS.items()}; A["CCS on hydrogen units"][4] += shift
+        return {k: tuple(v) for k, v in A.items()}
     A = copy.deepcopy(ASSUMPTIONS); A = {k: list(v) for k, v in A.items()}
     for k, v in A.items():
         if field == "earliest" and v[0] == "bin": v[4] += shift
@@ -122,10 +125,14 @@ if __name__ == "__main__":
     sens = []
     cases = [("Base case", None, None, None), ("Large projects online 2 years earlier", "earliest", None, -2),
              ("Large projects online 2 years later", "earliest", None, 2), ("Ramp rates -50%", "ramp", 0.5, None),
-             ("Ramp rates +50%", "ramp", 1.5, None), ("Capex -30%", "capex", 0.7, None), ("Capex +30%", "capex", 1.3, None)]
+             ("Ramp rates +50%", "ramp", 1.5, None), ("Capex -30%", "capex", 0.7, None), ("Capex +30%", "capex", 1.3, None),
+             ("Carbon capture online 1 year earlier (2030)", "ccs_earlier", None, -1), ("No added Rotterdam emissions", "no_growth", None, None)]
     for lab, f, fac, sh in cases:
-        A = ASSUMPTIONS if f is None else variant(f, fac, sh)
+        g0 = dict(GROWTH)
+        if f == "no_growth": GROWTH.update({y: 0.0 for y in YEARS})
+        A = ASSUMPTIONS if f in (None, "no_growth") else variant(f, fac, sh)
         o = solve("original", None, A); cu = solve("current", None, A); cc = solve("current", 150, A)
+        GROWTH.update(g0)
         sens.append({"case": lab, "min_2030": o["emissions"][2030], "orig_met": o["shortfall"][2030] < 1e-3,
                      "cur_npv": cu["npv_cost_eur_m"], "cur_capex": round(sum(cu["capex"].values())),
                      "cap_2040": cc["emissions"][2040], "cap_met": all(v < 1e-3 for v in cc["shortfall"].values())})

@@ -1376,20 +1376,20 @@
   "status": "Verified"
  },
  {
-  "where": "Report 4",
-  "item": "Abatement option costs, potentials, lead times, ETS price path, Rotterdam +0.25 Mt",
+  "where": "Report 4.1, Table 6",
+  "item": "Abatement option capex, operating costs, potentials (except where sourced), ramp rates, ETS price path, EUR 150 m/yr budget",
   "value": "Table 6",
-  "source": "Author's assumptions informed by DEA, IEA, IEAGHG",
+  "source": "Author's estimates; published ranges to check against: DEA, IEA GHR 2024, IEAGHG 2017",
   "page": "",
-  "status": "Modelling assumption"
+  "status": "Author's estimate (not taken from a specific table)"
  },
  {
   "where": "Report 4.2-4.3, deck",
-  "item": "Model results (2030 1.76 to 2.32 Mt, 2040 0.72 Mt, capex EUR 3.4 bn, -44% best case, GO share 63%)",
+  "item": "Model results: original 2030 target missed by 0.21 Mt (1.97 vs 1.76 Mt, -44%); 2040 floor 0.72 Mt; capex EUR 3.6 bn, NPV EUR 107 m; budget 150/250/350; flip cases (CCS 2030, no Rotterdam increase); GO share 63%",
   "value": "Tables 7-8",
-  "source": "Author's model (results.json, sensitivity.json, go_sensitivity.json)",
+  "source": "Author's model (results.json, sensitivity.json, budget_sweep.json, go_sensitivity.json)",
   "page": "",
-  "status": "Model output"
+  "status": "Model output (illustration)"
  },
  {
   "where": "Report 3.4",
@@ -1400,10 +1400,10 @@
   "status": "Verified"
  },
  {
-  "where": "Report 3.4",
-  "item": "Equinor NCI ambition changes (Feb 2025, June 2026)",
+  "where": "Report 3.4, exec summary, deck",
+  "item": "Equinor NCI ambition: -20%/-40% (2030/2035) to -15 to 20%/-30 to 40% in Feb 2025; then -5 to 15%/-15 to 30% in AR2025; June 2026 CMD repeated the 2035 range",
   "value": "",
-  "source": "Equinor CMU 2025; CMD press release 16 June 2026",
+  "source": "Equinor CMU 5 Feb 2025 (also Argus, 5 Feb 2025); Equinor AR2025; CMD press release 16 June 2026",
   "page": "",
   "status": "Verified"
  },
@@ -1464,7 +1464,7 @@
   "status": "Regulatory value"
  },
  {
-  "where": "Report 5.4, abstract, deck, LinkedIn",
+  "where": "Report 5.4, abstract, deck, summary charts",
   "item": "Grid counts as fully renewable below 18 g CO2eq/MJ with PPAs and correlation",
   "value": "Art 4(2)",
   "source": "Delegated Regulation (EU) 2023/1184",
@@ -1560,14 +1560,6 @@
   "status": "Author's judgement"
  },
  {
-  "where": "Report 6",
-  "item": "Overall and within-sector ranking",
-  "value": "Table 13",
-  "source": "Author's assessment",
-  "page": "",
-  "status": "Author's judgement"
- },
- {
   "where": "Report 3.1-3.3",
   "item": "Percentage changes, shares and the 32.6 Mt Scope 1+2 sum",
   "value": "",
@@ -1592,7 +1584,7 @@
   "status": "Found in source; not netted"
  },
  {
-  "where": "LinkedIn pack",
+  "where": "Summary charts",
   "item": "Ørsted Scope 1 184,732 t, Scope 3 8,812,092 t, total 8,997,560 t",
   "value": "",
   "source": "Ørsted AR2025",
@@ -1600,11 +1592,147 @@
   "status": "Verified"
  },
  {
-  "where": "LinkedIn pack",
+  "where": "Summary charts",
   "item": "SSAB 9,839 / 896 / 10,912 kt, total 21,647 kt",
   "value": "",
   "source": "SSAB AR2025 (printed pp 82-83)",
   "page": "p84",
   "status": "Verified"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Neste Scope 1+2 2025 3.08 Mt; 2024 2.68 Mt; change +0.40 Mt",
+  "value": "3.08",
+  "source": "Neste AR2025",
+  "page": "p111",
+  "status": "Verified on E1 table page; change is author's calculation"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Rotterdam expansion raises capacity from 1.4 to 2.7 Mt/yr, start-up by end-2027",
+  "value": "",
+  "source": "Oil & Gas Journal (Neste Rotterdam expansion)",
+  "page": "web",
+  "status": "Found in source (web)"
+ },
+ {
+  "where": "Report 4.1, Table 6",
+  "item": "Rotterdam adds 0.25 Mt/yr Scope 1+2 from 2027",
+  "value": "0.25",
+  "source": "Author's estimate; Neste publishes no site-level emissions",
+  "page": "",
+  "status": "Author's estimate"
+ },
+ {
+  "where": "Report 4.1, Table 6",
+  "item": "Carbon capture size 0.36 Mt/yr (Neste SHARC plan, cancelled Oct 2024)",
+  "value": "0.36",
+  "source": "carbonstorage.io SHARC entry; Neste/CINEA release 4 Apr 2022; Neste release 24 Oct 2024",
+  "page": "web",
+  "status": "Found in source (web)"
+ },
+ {
+  "where": "Report 4.1-4.2, Table 6",
+  "item": "Carbon capture earliest 2031: 2026 decision plus about 5 years announcement-to-operation",
+  "value": "2031",
+  "source": "IEA commentary 'It is time for CCUS to deliver', 15 Mar 2024",
+  "page": "web",
+  "status": "Lead time from source; 2026 decision year is author's assumption"
+ },
+ {
+  "where": "Report 4.1, Table 6",
+  "item": "120 MW electrolyser = project Neste withdrew from in Oct 2024",
+  "value": "120 MW",
+  "source": "Neste release 24 Oct 2024; European Hydrogen Observatory FI05",
+  "page": "web",
+  "status": "Verified on web page"
+ },
+ {
+  "where": "Report 4.1, Table 6",
+  "item": "Porvoo crude phase-out has no new timeline",
+  "value": "",
+  "source": "Neste release Dec 2025; S&P Global 15 Dec 2025",
+  "page": "web",
+  "status": "Found in source (web)"
+ },
+ {
+  "where": "Report 4.1, Table 6",
+  "item": "Renewable electricity option size = remaining market-based Scope 2 0.41 Mt; GOs cover 90.7% of electricity",
+  "value": "0.41",
+  "source": "Neste AR2025",
+  "page": "p111-112",
+  "status": "Verified"
+ },
+ {
+  "where": "Report Table 6",
+  "item": "Capex for carbon capture EUR 300 m (scaled from earlier 0.60 Mt/EUR 500 m assumption)",
+  "value": "300",
+  "source": "Author's estimate",
+  "page": "",
+  "status": "Author's estimate"
+ },
+ {
+  "where": "App. A, Excel",
+  "item": "Neste renewable share of energy consumption 15% (2025), 20% (2024)",
+  "value": "15%",
+  "source": "Neste AR2025",
+  "page": "p110",
+  "status": "Verified"
+ },
+ {
+  "where": "App. A, Excel",
+  "item": "Fortum fossil share of sales 13% (2025), 12% (2024)",
+  "value": "13%",
+  "source": "Fortum Financials 2025",
+  "page": "p42, p61",
+  "status": "Verified"
+ },
+ {
+  "where": "App. A, Excel",
+  "item": "Ørsted 8.9 GW renewable capacity under construction end-2025",
+  "value": "8.9 GW",
+  "source": "Ørsted AR2025",
+  "page": "",
+  "status": "Verified"
+ },
+ {
+  "where": "App. A, Excel, report",
+  "item": "Statkraft cat 11 2025: 1.17 Mt sold assets (district heating sale) and 0.43 Mt gas for gas-fired peaking plants",
+  "value": "1.61",
+  "source": "Statkraft AR2025",
+  "page": "",
+  "status": "Verified"
+ },
+ {
+  "where": "Exec summary, App. A",
+  "item": "SSAB Oxelösund EAF start-up expected early 2027",
+  "value": "2027",
+  "source": "SSAB AR2025",
+  "page": "p10, p15",
+  "status": "Verified"
+ },
+ {
+  "where": "App. A, report 7.1",
+  "item": "Vattenfall totals 23.2 (AR p93), 23.5 and 25.9 incl. 2.4 Mt (Q4 2025 report), 23.72 and target 18.91 (targets page); target 18.2 (AR p12, p93)",
+  "value": "",
+  "source": "Vattenfall AR2025; Q4 2025 report; Our targets web page",
+  "page": "p93, p127",
+  "status": "Verified"
+ },
+ {
+  "where": "App. A",
+  "item": "Vattenfall gas sold to formerly owned companies (2.4 Mt) excluded until 2026 rebaselining",
+  "value": "2.4",
+  "source": "Vattenfall AR2025",
+  "page": "p127",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 5.2, Table 10",
+  "item": "Electrolyser 52 kWh/kg and CO2 capture 0.15 kWh/kg: central values chosen within published ranges",
+  "value": "",
+  "source": "IEA GHR 2024; DEA technology data",
+  "page": "",
+  "status": "Author's choice within literature ranges"
  }
 ]

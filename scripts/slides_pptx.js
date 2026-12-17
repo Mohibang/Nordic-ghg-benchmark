@@ -138,23 +138,23 @@ const tg = [["Company", "SBTi near-term", "SBTi net zero", "Note"],
   ["Neste", "Not eligible (refiner)", "Not eligible", "2030 target cut to -24%"]].map((r, i) => i === 0 ? r.map(t => ({ text: t, options: { bold: true, fill: { color: HEX.rule } } })) : r);
 s.addTable(tg, { x: 0.6, y: 1.5, w: 8.2, colW: [1.6, 1.7, 2.0, 2.9], fontSize: 13, color: "000000", border: { type: "solid", pt: 0.5, color: HEX.grey }, rowH: 0.47, valign: "middle", objectName: "Targets table" });
 stat(s, 9.2, 1.6, 3.5, "-50% → -24%", "Neste's 2030 Scope 1 and 2 target, revised December 2025", "Neste target");
-stat(s, 9.2, 3.25, 3.5, "Twice", "Equinor lowered its net carbon intensity ambition, Feb 2025 and June 2026", "Equinor");
+stat(s, 9.2, 3.25, 3.5, "Twice", "Equinor lowered its net carbon intensity ambition: Feb 2025, then in its 2025 annual report", "Equinor");
 stat(s, 9.2, 4.9, 3.5, "4.8%", "SSAB's cut since 2018; the big steps come with electric arc furnaces", "SSAB");
 source(s, "Sources: company reports and target pages; SBTi target dashboard.");
 
 // ---------- 7 Neste model
 pres.addSection({ title: "Neste case studies" });
 s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Neste case studies" });
-s.addText("With assumed lead times, Neste's original 2030 target fails", { placeholder: "title" });
+s.addText("In my model, Neste's original 2030 target misses by 0.21 Mt", { placeholder: "title" });
 const yrs = Object.keys(RES[0].emissions);
 const ser = (r, n) => ({ name: n, labels: yrs, values: yrs.map(y => r.emissions[y]) });
 s.addChart(pres.charts.LINE, [ser(RES[0], "Current targets, no budget limit"), ser(RES[1], "Current targets, EUR 150 m/yr budget"), ser(RES[2], "Original -50% by 2030, no budget limit")],
   { x: 0.6, y: 1.5, w: 7.8, h: 5.0, chartColors: [HEX.navy, HEX.brick, HEX.steel], lineSize: 2, lineDataSymbol: "none", showLegend: true, legendPos: "b", legendFontSize: 12,
     showTitle: true, title: "Neste Scope 1 and 2 emissions by scenario (Mt CO₂e)", titleFontSize: 13, titleColor: "000000", valAxisMinVal: 0, ...chartText, ...grid(), objectName: "Neste pathway chart" });
-stat(s, 8.9, 1.6, 3.8, "-44%", "Best 2030 result with unlimited money; delivery two years faster would close the gap", "Best 2030");
+stat(s, 8.9, 1.6, 3.8, "0.21 Mt", "Gap to -50% by 2030 in the model; carbon capture one year earlier closes it", "Gap 2030");
 stat(s, 8.9, 3.25, 3.8, "0.72 Mt", "2040 floor, set by the 2.0 Mt Porvoo pool; the target needs 0.70 Mt", "2040");
 stat(s, 8.9, 4.9, 3.8, "1.57 Mt", "2040 at EUR 150 m a year: 15 years gives EUR 2.25 bn, below Porvoo's EUR 2.5 bn", "Budget");
-source(s, "Source: author's Pyomo MILP model solved with HiGHS; costs, potentials and lead times are illustrative assumptions.");
+source(s, "Source: author's Pyomo MILP model solved with HiGHS. Costs, potentials and most lead times are my estimates; carbon capture size from Neste's SHARC plan. Not a forecast of Neste's options.");
 
 // ---------- 8 LCA results
 s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Neste case studies" });
@@ -187,16 +187,16 @@ stat(s, 8.9, 3.25, 3.8, (L.share_below.rfnbo * 100).toFixed(1) + "%", "of interv
 stat(s, 8.9, 4.9, 3.8, "63 g/kWh", "2025 mean, from 35,040 values; cleanest interval 34", "Mean");
 source(s, "Source: Energy-Charts (Fraunhofer ISE), Finland, 15-minute CO₂e intensity, used as published; author's model.");
 
-// ---------- 10 ranking
+// ---------- 10 scorecard
 pres.addSection({ title: "Conclusions" });
 s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Conclusions" });
-s.addText("Ranking and what to ask next", { placeholder: "title" });
-const rk = ["Ørsted", "Fortum", "Vattenfall", "Stora Enso", "UPM", "SSAB", "Statkraft", "Equinor", "Neste"];
-rk.forEach((n, i) => {
-  const y = 1.55 + i * 0.53;
-  s.addShape(pres.shapes.OVAL, { x: 0.6, y, w: 0.42, h: 0.42, fill: { color: i < 3 ? C.text2 : C.accent2 }, line: { color: i < 3 ? C.text2 : C.accent2 }, objectName: `Rank ${i + 1} circle` });
-  txt(s, String(i + 1), { x: 0.6, y, w: 0.42, h: 0.42, fontSize: 14, bold: true, color: C.background1, align: "center", valign: "middle", objectName: `Rank ${i + 1} number` });
-  txt(s, n, { x: 1.2, y, w: 3.0, h: 0.42, fontSize: 16, valign: "middle", objectName: `Rank ${i + 1} name` });
+s.addText("Scorecard and what to ask next", { placeholder: "title" });
+txt(s, "Disclosure and target quality", { x: 0.6, y: 1.5, w: 3.9, h: 0.4, fontSize: 15, bold: true, color: C.text2, objectName: "Scorecard heading" });
+const sc = [["Ørsted", "100%"], ["Fortum", "93%"], ["Vattenfall", "93%"], ["SSAB", "79%"], ["UPM", "71%"], ["Stora Enso", "71%"], ["Neste", "67%"], ["Equinor", "67%"], ["Statkraft", "57%"]];
+sc.forEach(([n, v], i) => {
+  const y = 2.0 + i * 0.47;
+  txt(s, n, { x: 0.6, y, w: 2.6, h: 0.4, fontSize: 16, valign: "middle", objectName: `Score ${i + 1} name` });
+  txt(s, v, { x: 3.2, y, w: 1.2, h: 0.4, fontSize: 16, bold: true, align: "right", valign: "middle", objectName: `Score ${i + 1} value` });
 });
 s.addShape(pres.shapes.RECTANGLE, { x: 4.8, y: 1.55, w: 7.9, h: 4.75, fill: { color: C.background2 }, line: { color: C.background2 }, objectName: "Questions card" });
 txt(s, [
@@ -205,9 +205,9 @@ txt(s, [
   { text: "How will Neste fund the post-2030 projects its own targets rely on?", options: { bullet: true, breakLine: true } },
   { text: "When will Statkraft set absolute targets, and what happens to its gas plants?", options: { bullet: true, breakLine: true } },
   { text: "How do Stora Enso's two Scope 1 and 2 figures reconcile?", options: { bullet: true, breakLine: true } },
-  { text: "Which of Vattenfall's four 2025 totals (23.2 to 25.9 Mt) does its 2030 target use?", options: { bullet: true, breakLine: true } },
+  { text: "How do Vattenfall's four 2025 totals (23.2 to 25.9 Mt) and two 2030 targets reconcile?", options: { bullet: true, breakLine: true } },
   { text: "Can e-fuels at Neste secure dedicated wind power and biogenic CO₂?", options: { bullet: true } }],
   { x: 5.1, y: 1.8, w: 7.3, h: 4.3, fontSize: 16, paraSpaceAfter: 10, objectName: "Questions list" });
-source(s, "Ranking weighs operational progress, Scope 3 trajectory, target quality and disclosure (author's assessment). Independent analysis of public reports, not investment advice.");
+source(s, "Scorecard: seven criteria, 0 to 2 points each; Neste and Equinor scored without SBTi validation, which is not available to them (author's assessment). Not an overall ranking. Independent analysis of public reports, not investment advice.");
 
 pres.writeFile({ fileName: OUT }).then(() => console.log("written", OUT));

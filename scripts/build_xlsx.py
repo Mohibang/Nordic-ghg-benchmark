@@ -146,7 +146,16 @@ for lab,r in zip(labs,R_):
     nm_.append([lab,r["emissions"]["2030"],r["emissions"]["2035"],r["emissions"]["2040"],round(sum(r["capex"].values())),"Yes" if all(v<1e-3 for v in r["shortfall"].values()) else "No"])
 nm_.append([]); header(nm_,7,["Sensitivity case","Lowest 2030 (Mt)","Original 2030 target met?","Current targets: NPV (EUR m)","Current targets: capex (EUR m)",""])
 for x in S_: nm_.append([x["case"],x["min_2030"],"Yes" if x["orig_met"] else "No",x["cur_npv"],x["cur_capex"]])
-nm_.append([]); nm_.append(["Illustrative screening model by the author; see report chapter 4 and model/neste_pathway code."])
+nm_.append([]); header(nm_,nm_.max_row+1,["Option","Max cut (Mt/yr)","Capex","Opex (EUR/t)","Online from","Basis for size and timing"])
+for row in [["Renewable electricity (PPAs, GOs)",0.41,"none",8,2026,"Size: Neste's remaining market-based Scope 2 in 2025 (AR2025)"],
+ ["Energy efficiency programme",0.20,"EUR 300 m per Mt/yr",-10,2026,"Author's estimate"],
+ ["Electrolytic H2, 120 MW",0.15,"EUR 250 m",150,2028,"120 MW = project Neste withdrew from in Oct 2024; abatement and timing author's estimate"],
+ ["Electrolytic H2, 300 MW",0.35,"EUR 550 m",140,2030,"Author's estimate"],
+ ["Electrified process heat",0.40,"EUR 900 m per Mt/yr",60,2028,"Author's estimate"],
+ ["CCS on hydrogen units",0.36,"EUR 300 m",70,2031,"0.36 Mt/yr = capture size of Neste's SHARC plan; 2031 = 2026 decision + about 5 years (IEA 2024)"],
+ ["Porvoo crude-to-renewables conversion",1.20,"EUR 2,500 m",0,2033,"Author's estimate; Neste has given no new timeline"]]: nm_.append(row)
+nm_.append(["All capex and operating costs, the ETS price path, the EUR 150 m/yr budget and Rotterdam +0.25 Mt/yr are the author's estimates."])
+nm_.append([]); nm_.append(["Illustrative screening model by the author, not a forecast of Neste's options; see report chapter 4 and model/neste_pathway code."])
 widths(nm_,[48,14,22,22,22,14])
 
 # 6d e-methanol LCA (inputs and live formulas)
@@ -242,7 +251,7 @@ rb.freeze_panes="B2"
 # 10 Provenance log
 import json as _j
 pv=wb.create_sheet("Provenance")
-pv.append(["Provenance log: every number in the report, Excel model, slides and LinkedIn pack, with its source page (PDF page numbers of the 2025 reports), or marked as the author's calculation, assumption or judgement."])
+pv.append(["Provenance log: every number in the report, Excel model, slides and summary charts, with its source page (PDF page numbers of the 2025 reports), or marked as the author's calculation, assumption or judgement."])
 pv["A1"].font=H
 header(pv,2,["Where used","Item","Value","Source","Page","Status"])
 for r in _j.load(open('../provenance.json')):

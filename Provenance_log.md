@@ -1,8 +1,8 @@
 # Provenance log
 
-Every number in the report, the Excel model, the slides and the LinkedIn pack, with its source. Page numbers are PDF pages of the 2025 reports listed in the References of the report.
+Every number in the report, the Excel model, the slides and the summary charts, with its source. Page numbers are PDF pages of the 2025 reports listed in the References of the report.
 
-Status: *Verified on E1 table page* means the value was read in the company's E1-6 table. *Found in source* means it was found on the page given. *Model output*, *Modelling assumption*, *Author's calculation* and *Author's judgement* are the author's own work. No value is left untraced.
+Status: *Verified on E1 table page* means the value was read in the company's E1-6 table. *Found in source* means it was found on the page or web page given. *Author's estimate* marks a model input that I chose myself and that does not come from a source. *Model output*, *Author's calculation* and *Author's judgement* are my own work. No value is left untraced.
 
 | Where | Item | Value | Source | Page | Status |
 |---|---|---|---|---|---|
@@ -178,10 +178,10 @@ Status: *Verified on E1 table page* means the value was read in the company's E1
 | Report 4.1 | Neste Scope 1 share in EU ETS (model input) | 94% | Neste AR2025 | p111 | Verified |
 | Report 4.1 | Neste 2019 base year Scope 1+2 | 3.52 Mt | Neste AR2025 | p107 | Verified |
 | Report 4.1 | Neste Scope 1+2 2025 (model start) | 3.08 Mt | Neste AR2025 (2.669 + 0.412) | p111 | Verified |
-| Report 4 | Abatement option costs, potentials, lead times, ETS price path, Rotterdam +0.25 Mt | Table 6 | Author's assumptions informed by DEA, IEA, IEAGHG |  | Modelling assumption |
-| Report 4.2-4.3, deck | Model results (2030 1.76 to 2.32 Mt, 2040 0.72 Mt, capex EUR 3.4 bn, -44% best case, GO share 63%) | Tables 7-8 | Author's model (results.json, sensitivity.json, go_sensitivity.json) |  | Model output |
+| Report 4.1, Table 6 | Abatement option capex, operating costs, potentials (except where sourced), ramp rates, ETS price path, EUR 150 m/yr budget | Table 6 | Author's estimates; published ranges to check against: DEA, IEA GHR 2024, IEAGHG 2017 |  | Author's estimate (not taken from a specific table) |
+| Report 4.2-4.3, deck | Model results: original 2030 target missed by 0.21 Mt (1.97 vs 1.76 Mt, -44%); 2040 floor 0.72 Mt; capex EUR 3.6 bn, NPV EUR 107 m; budget 150/250/350; flip cases (CCS 2030, no Rotterdam increase); GO share 63% | Tables 7-8 | Author's model (results.json, sensitivity.json, budget_sweep.json, go_sensitivity.json) |  | Model output (illustration) |
 | Report 3.4 | Neste revised targets -24/-50/-80% vs 2019 |  | Neste press release 15 Dec 2025 |  | Verified |
-| Report 3.4 | Equinor NCI ambition changes (Feb 2025, June 2026) |  | Equinor CMU 2025; CMD press release 16 June 2026 |  | Verified |
+| Report 3.4, exec summary, deck | Equinor NCI ambition: -20%/-40% (2030/2035) to -15 to 20%/-30 to 40% in Feb 2025; then -5 to 15%/-15 to 30% in AR2025; June 2026 CMD repeated the 2035 range |  | Equinor CMU 5 Feb 2025 (also Argus, 5 Feb 2025); Equinor AR2025; CMD press release 16 June 2026 |  | Verified |
 | Report 3.4 | Equinor NCI 64.9 g/MJ in 2025 vs 67.4 in 2019 | -4% | Equinor AR2025 | p105 | Verified |
 | Report 5 | LCA inventory values (52 kWh/kg H2, 1.1 kWh/kg synthesis, 0.15 kWh/kg CO2, 3 g/MJ other) | Table 10 | IEA, DEA, Dahiru et al.; other inputs is author's assumption |  | Literature value / assumption |
 | Report 5 | Wind electricity 11 g CO2e/kWh |  | IPCC AR5 WGIII Annex III (Schlömer et al. 2014) |  | Literature value |
@@ -189,7 +189,7 @@ Status: *Verified on E1 table page* means the value was read in the company's E1
 | Report 5.2 | Electricity Maps Finland 2025: 66.4 g/kWh flow-traced, 72.8 production-based |  | Electricity Maps |  | Cross-check value |
 | Report 5 | Diesel 94, HVO default 16, typical 11 g CO2e/MJ; 40% processing mark-up in defaults |  | RED II Annex V |  | Regulatory value |
 | Report 5 | RFNBO threshold 28.2 g CO2e/MJ (70% saving vs 94) |  | RED III; DA 2023/1185 |  | Regulatory value |
-| Report 5.4, abstract, deck, LinkedIn | Grid counts as fully renewable below 18 g CO2eq/MJ with PPAs and correlation | Art 4(2) | Delegated Regulation (EU) 2023/1184 | Art 4(2) | Verified on EUR-Lex text |
+| Report 5.4, abstract, deck, summary charts | Grid counts as fully renewable below 18 g CO2eq/MJ with PPAs and correlation | Art 4(2) | Delegated Regulation (EU) 2023/1184 | Art 4(2) | Verified on EUR-Lex text |
 | Report 5.4 | Monthly matching to 2029, hourly from 2030; EUR 20/MWh or 0.36 x EUA hours count as matched | Art 6 | Delegated Regulation (EU) 2023/1184 | Art 6 | Verified on EUR-Lex text |
 | Report 5.4 | Finland meets the 18 g condition |  | Fortum article, October 2024 |  | Company statement (secondary) |
 | Report 5.4, table 11 | Regulatory e-methanol result about 3 g CO2e/MJ | 3.0 | Author's calculation: electricity at zero under DA 2023/1185, other inputs 3 g/MJ |  | Author's calculation (indicative) |
@@ -201,11 +201,27 @@ Status: *Verified on E1 table page* means the value was read in the company's E1
 | Report 1.1 | Straub et al.: ten assessment methods |  | Research Square preprint 2025 |  | Verified on preprint |
 | Report 2.1 | Revised ESRS adopted 3 July 2026, applies from FY2027 |  | DR (EU) 2026/1563; EY and Deloitte summaries |  | Verified |
 | Report 3.5 | Scorecard points and weight sensitivity | Table 5 | Author's assessment |  | Author's judgement |
-| Report 6 | Overall and within-sector ranking | Table 13 | Author's assessment |  | Author's judgement |
 | Report 3.1-3.3 | Percentage changes, shares and the 32.6 Mt Scope 1+2 sum |  | Calculated from the reported values above |  | Author's calculation |
 | Report 3.4 | Vattenfall totals 23.5 Mt (Q4), 23.72 Mt and 18.91 Mt (targets page), 25.9 Mt incl. 2.4 Mt |  | Vattenfall Q4 2025 report and targets page |  | Found in source (web) |
 | Report 3.6 | Avoided emissions: Neste 14.2 Mt, Stora Enso 14.6 Mt; carbon credits 0.6 Mt Vattenfall |  | Neste AR p36; Stora Enso AR; Vattenfall AR |  | Found in source; not netted |
-| LinkedIn pack | Ørsted Scope 1 184,732 t, Scope 3 8,812,092 t, total 8,997,560 t |  | Ørsted AR2025 | p78 | Verified |
-| LinkedIn pack | SSAB 9,839 / 896 / 10,912 kt, total 21,647 kt |  | SSAB AR2025 (printed pp 82-83) | p84 | Verified |
+| Summary charts | Ørsted Scope 1 184,732 t, Scope 3 8,812,092 t, total 8,997,560 t |  | Ørsted AR2025 | p78 | Verified |
+| Summary charts | SSAB 9,839 / 896 / 10,912 kt, total 21,647 kt |  | SSAB AR2025 (printed pp 82-83) | p84 | Verified |
+| Report 4.1 | Neste Scope 1+2 2025 3.08 Mt; 2024 2.68 Mt; change +0.40 Mt | 3.08 | Neste AR2025 | p111 | Verified on E1 table page; change is author's calculation |
+| Report 4.1 | Rotterdam expansion raises capacity from 1.4 to 2.7 Mt/yr, start-up by end-2027 |  | Oil & Gas Journal (Neste Rotterdam expansion) | web | Found in source (web) |
+| Report 4.1, Table 6 | Rotterdam adds 0.25 Mt/yr Scope 1+2 from 2027 | 0.25 | Author's estimate; Neste publishes no site-level emissions |  | Author's estimate |
+| Report 4.1, Table 6 | Carbon capture size 0.36 Mt/yr (Neste SHARC plan, cancelled Oct 2024) | 0.36 | carbonstorage.io SHARC entry; Neste/CINEA release 4 Apr 2022; Neste release 24 Oct 2024 | web | Found in source (web) |
+| Report 4.1-4.2, Table 6 | Carbon capture earliest 2031: 2026 decision plus about 5 years announcement-to-operation | 2031 | IEA commentary 'It is time for CCUS to deliver', 15 Mar 2024 | web | Lead time from source; 2026 decision year is author's assumption |
+| Report 4.1, Table 6 | 120 MW electrolyser = project Neste withdrew from in Oct 2024 | 120 MW | Neste release 24 Oct 2024; European Hydrogen Observatory FI05 | web | Verified on web page |
+| Report 4.1, Table 6 | Porvoo crude phase-out has no new timeline |  | Neste release Dec 2025; S&P Global 15 Dec 2025 | web | Found in source (web) |
+| Report 4.1, Table 6 | Renewable electricity option size = remaining market-based Scope 2 0.41 Mt; GOs cover 90.7% of electricity | 0.41 | Neste AR2025 | p111-112 | Verified |
+| Report Table 6 | Capex for carbon capture EUR 300 m (scaled from earlier 0.60 Mt/EUR 500 m assumption) | 300 | Author's estimate |  | Author's estimate |
+| App. A, Excel | Neste renewable share of energy consumption 15% (2025), 20% (2024) | 15% | Neste AR2025 | p110 | Verified |
+| App. A, Excel | Fortum fossil share of sales 13% (2025), 12% (2024) | 13% | Fortum Financials 2025 | p42, p61 | Verified |
+| App. A, Excel | Ørsted 8.9 GW renewable capacity under construction end-2025 | 8.9 GW | Ørsted AR2025 |  | Verified |
+| App. A, Excel, report | Statkraft cat 11 2025: 1.17 Mt sold assets (district heating sale) and 0.43 Mt gas for gas-fired peaking plants | 1.61 | Statkraft AR2025 |  | Verified |
+| Exec summary, App. A | SSAB Oxelösund EAF start-up expected early 2027 | 2027 | SSAB AR2025 | p10, p15 | Verified |
+| App. A, report 7.1 | Vattenfall totals 23.2 (AR p93), 23.5 and 25.9 incl. 2.4 Mt (Q4 2025 report), 23.72 and target 18.91 (targets page); target 18.2 (AR p12, p93) |  | Vattenfall AR2025; Q4 2025 report; Our targets web page | p93, p127 | Verified |
+| App. A | Vattenfall gas sold to formerly owned companies (2.4 Mt) excluded until 2026 rebaselining | 2.4 | Vattenfall AR2025 | p127 | Verified |
+| Report 5.2, Table 10 | Electrolyser 52 kWh/kg and CO2 capture 0.15 kWh/kg: central values chosen within published ranges |  | IEA GHR 2024; DEA technology data |  | Author's choice within literature ranges |
 
-201 entries. Verified on E1 table page: 131; Found in source (E1 section): 14; Verified: 12; Found in source: 11; Not reported by the company; shown as n/a: 8; Verified on web page: 3; Literature value / assumption: 2; Literature value: 2; Regulatory value: 2; Verified on EUR-Lex text: 2; Author's judgement: 2; Verified; UPM share is author's calculation: 1; Verified; 'no reason found' means none in the E1 section: 1; Modelling assumption: 1; Model output: 1; Downloaded data; author's calculation: 1; Cross-check value: 1; Company statement (secondary): 1; Author's calculation (indicative): 1; Verified on preprint: 1; Author's calculation: 1; Found in source (web): 1; Found in source; not netted: 1.
+217 entries. Verified on E1 table page: 131; Verified: 20; Found in source (E1 section): 14; Found in source: 11; Not reported by the company; shown as n/a: 8; Verified on web page: 4; Found in source (web): 4; Literature value / assumption: 2; Literature value: 2; Regulatory value: 2; Verified on EUR-Lex text: 2; Author's estimate: 2; Verified; UPM share is author's calculation: 1; Verified; 'no reason found' means none in the E1 section: 1; Author's estimate (not taken from a specific table): 1; Model output (illustration): 1; Downloaded data; author's calculation: 1; Cross-check value: 1; Company statement (secondary): 1; Author's calculation (indicative): 1; Verified on preprint: 1; Author's judgement: 1; Author's calculation: 1; Found in source; not netted: 1; Verified on E1 table page; change is author's calculation: 1; Lead time from source; 2026 decision year is author's assumption: 1; Author's choice within literature ranges: 1.
