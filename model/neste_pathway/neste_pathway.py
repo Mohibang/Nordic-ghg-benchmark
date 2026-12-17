@@ -105,6 +105,9 @@ def solve(target_key, capex_cap=None, A=None):
            "online": {o: next((y for y in YEARS if pe.value(m.on[o, y]) > 0.5 or pe.value(m.cap[o, y]) > 1e-4), None) for o in O}}
 
 def variant(field, factor=None, shift=None):
+    if field == "heat_dea":
+        A = {k: list(v) for k, v in ASSUMPTIONS.items()}; A["Electrified process heat"][2] = 75  # DEA 2025 electric boiler, 10 kV steam, 0.13 MEUR/MW x ~560 MW per Mt/yr
+        return {k: tuple(v) for k, v in A.items()}
     if field == "ccs_earlier":
         A = {k: list(v) for k, v in ASSUMPTIONS.items()}; A["CCS on hydrogen units"][4] += shift
         return {k: tuple(v) for k, v in A.items()}
@@ -126,7 +129,8 @@ if __name__ == "__main__":
     cases = [("Base case", None, None, None), ("Large projects online 2 years earlier", "earliest", None, -2),
              ("Large projects online 2 years later", "earliest", None, 2), ("Ramp rates -50%", "ramp", 0.5, None),
              ("Ramp rates +50%", "ramp", 1.5, None), ("Capex -30%", "capex", 0.7, None), ("Capex +30%", "capex", 1.3, None),
-             ("Carbon capture online 1 year earlier (2030)", "ccs_earlier", None, -1), ("No added Rotterdam emissions", "no_growth", None, None)]
+             ("Carbon capture online 1 year earlier (2030)", "ccs_earlier", None, -1), ("No added Rotterdam emissions", "no_growth", None, None),
+             ("Electrified heat at DEA electric boiler cost", "heat_dea", None, None)]
     for lab, f, fac, sh in cases:
         g0 = dict(GROWTH)
         if f == "no_growth": GROWTH.update({y: 0.0 for y in YEARS})

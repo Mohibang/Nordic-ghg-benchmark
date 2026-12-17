@@ -79,5 +79,14 @@
   "cur_capex": 3220,
   "cap_2040": 1.32,
   "cap_met": false
+ },
+ {
+  "case": "Electrified heat at DEA electric boiler cost",
+  "min_2030": 1.97,
+  "orig_met": false,
+  "cur_npv": -47.4,
+  "cur_capex": 3440,
+  "cap_2040": 1.57,
+  "cap_met": false
  }
 ]

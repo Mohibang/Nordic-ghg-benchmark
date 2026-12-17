@@ -1377,9 +1377,9 @@
  },
  {
   "where": "Report 4.1, Table 6",
-  "item": "Abatement option capex, operating costs, potentials (except where sourced), ramp rates, ETS price path, EUR 150 m/yr budget",
+  "item": "Operating costs, efficiency and renewable electricity costs, ramp rates, ETS price path, EUR 150 m/yr budget, electrified heat capex",
   "value": "Table 6",
-  "source": "Author's estimates; published ranges to check against: DEA, IEA GHR 2024, IEAGHG 2017",
+  "source": "Author's estimates; checked against DEA process heat data, BNEF ETS forecast",
   "page": "",
   "status": "Author's estimate (not taken from a specific table)"
  },
@@ -1664,14 +1664,6 @@
   "status": "Verified"
  },
  {
-  "where": "Report Table 6",
-  "item": "Capex for carbon capture EUR 300 m (scaled from earlier 0.60 Mt/EUR 500 m assumption)",
-  "value": "300",
-  "source": "Author's estimate",
-  "page": "",
-  "status": "Author's estimate"
- },
- {
   "where": "App. A, Excel",
   "item": "Neste renewable share of energy consumption 15% (2025), 20% (2024)",
   "value": "15%",
@@ -1734,5 +1726,53 @@
   "source": "IEA GHR 2024; DEA technology data",
   "page": "",
   "status": "Author's choice within literature ranges"
+ },
+ {
+  "where": "Report Table 6",
+  "item": "Electrolyser installed cost ~USD 2,000/kW alkaline, USD 2,450/kW PEM outside China (2023); model EUR 2,100/kW (120 MW), EUR 1,830/kW (300 MW)",
+  "value": "",
+  "source": "IEA Global Hydrogen Review 2024, as reported by Argus",
+  "page": "web",
+  "status": "Found in source (secondary)"
+ },
+ {
+  "where": "Report Table 6",
+  "item": "SMR emits 8.3 kg CO2/kg H2 (1.37 Mt/yr at 450 t H2/d)",
+  "value": "8.3",
+  "source": "Roussanaly et al. 2020, CET 81",
+  "page": "",
+  "status": "Author's calculation from source"
+ },
+ {
+  "where": "Report Table 6 note",
+  "item": "CCS full chain EUR 67/t avoided (capture 57%, storage 26%) at 1.2 Mt/yr; ship Baltic-North Sea EUR 78-92/t at 3 Mt/yr; model EUR 155/t",
+  "value": "",
+  "source": "Roussanaly et al. 2020; SINTEF CO2LOS IV",
+  "page": "",
+  "status": "Found in source; comparison is author's calculation"
+ },
+ {
+  "where": "Report Table 6, 4.3",
+  "item": "Electric steam boiler 10 kV, 0.11 MEUR/MW (2025), grid connection excluded; sensitivity at EUR 75 m per Mt/yr leaves 2030 at 1.97 Mt, capex EUR 3.44 bn",
+  "value": "0.11",
+  "source": "Danish Energy Agency, Technology Data for Industrial Process Heat v0006, sheet 5.1b",
+  "page": "",
+  "status": "Verified on data sheet; sensitivity is model output"
+ },
+ {
+  "where": "Report Table 6",
+  "item": "Porvoo transformation total investment estimate about EUR 2.5 billion",
+  "value": "2500",
+  "source": "Neste press release 20 Dec 2023",
+  "page": "web",
+  "status": "Verified on web page"
+ },
+ {
+  "where": "Report Table 6 note",
+  "item": "EU ETS up to EUR 185/t in 2035 (BNEF)",
+  "value": "185",
+  "source": "Eurometal, 18 Apr 2026, citing BNEF",
+  "page": "web",
+  "status": "Found in source (secondary)"
  }
 ]

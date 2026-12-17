@@ -149,12 +149,12 @@ for x in S_: nm_.append([x["case"],x["min_2030"],"Yes" if x["orig_met"] else "No
 nm_.append([]); header(nm_,nm_.max_row+1,["Option","Max cut (Mt/yr)","Capex","Opex (EUR/t)","Online from","Basis for size and timing"])
 for row in [["Renewable electricity (PPAs, GOs)",0.41,"none",8,2026,"Size: Neste's remaining market-based Scope 2 in 2025 (AR2025)"],
  ["Energy efficiency programme",0.20,"EUR 300 m per Mt/yr",-10,2026,"Author's estimate"],
- ["Electrolytic H2, 120 MW",0.15,"EUR 250 m",150,2028,"120 MW = project Neste withdrew from in Oct 2024; abatement and timing author's estimate"],
- ["Electrolytic H2, 300 MW",0.35,"EUR 550 m",140,2030,"Author's estimate"],
- ["Electrified process heat",0.40,"EUR 900 m per Mt/yr",60,2028,"Author's estimate"],
- ["CCS on hydrogen units",0.36,"EUR 300 m",70,2031,"0.36 Mt/yr = capture size of Neste's SHARC plan; 2031 = 2026 decision + about 5 years (IEA 2024)"],
- ["Porvoo crude-to-renewables conversion",1.20,"EUR 2,500 m",0,2033,"Author's estimate; Neste has given no new timeline"]]: nm_.append(row)
-nm_.append(["All capex and operating costs, the ETS price path, the EUR 150 m/yr budget and Rotterdam +0.25 Mt/yr are the author's estimates."])
+ ["Electrolytic H2, 120 MW",0.15,"EUR 250 m",150,2028,"120 MW = project Neste withdrew from in Oct 2024; capex ~EUR 2,100/kW vs IEA GHR 2024 ~USD 2,000-2,450/kW (via Argus); 8.3 kg CO2/kg H2 derived from Roussanaly et al. 2020"],
+ ["Electrolytic H2, 300 MW",0.35,"EUR 550 m",140,2030,"Capex ~EUR 1,830/kW, same IEA benchmark; size and timing author's estimate"],
+ ["Electrified process heat",0.40,"EUR 900 m per Mt/yr",60,2028,"Author's estimate; DEA electric steam boiler 0.11 MEUR/MW (~EUR 75 m per Mt/yr) excludes high-temperature heaters and grid connection; tested as a sensitivity"],
+ ["CCS on hydrogen units",0.36,"EUR 300 m",70,2031,"0.36 Mt/yr = capture size of Neste's SHARC plan; 2031 = 2026 decision + about 5 years (IEA 2024); EUR 155/t levelised vs ~EUR 130-150/t full chain from Roussanaly et al. 2020 and SINTEF CO2LOS IV"],
+ ["Porvoo crude-to-renewables conversion",1.20,"EUR 2,500 m",0,2033,"EUR 2.5 bn = Neste's own estimate (20 Dec 2023); abatement and timing author's estimate"]]: nm_.append(row)
+nm_.append(["Operating costs, efficiency and renewable electricity costs, the ETS price path (below BNEF's up to EUR 185/t in 2035), the EUR 150 m/yr budget and Rotterdam +0.25 Mt/yr are the author's estimates."])
 nm_.append([]); nm_.append(["Illustrative screening model by the author, not a forecast of Neste's options; see report chapter 4 and model/neste_pathway code."])
 widths(nm_,[48,14,22,22,22,14])
 
