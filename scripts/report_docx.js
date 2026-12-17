@@ -392,6 +392,8 @@ B.push(H("7. Conclusions and recommendations",HeadingLevel.HEADING_1),
  BL("Ask each company's investor relations team to confirm the figures and page references in the provenance sheet before the next edition."),
  BL("Apply the optimisation model to SSAB or Fortum, and add uncertainty analysis on costs and lead times."),
  BL("Have the life cycle assessment critically reviewed, replace the lumped infrastructure term with ecoinvent data, add marginal grid intensities and other impact categories such as water and land use."),
+ H("Disclaimer",HeadingLevel.HEADING_2),
+ P("I did this study on my own. It is not affiliated with or endorsed by any of the companies named in it. All figures come from public reports and web pages available in December 2026, and the provenance log shows where each one comes from. The scorecard and the Neste model are my own assessment, and the model rests largely on my own estimates, so neither should be read as a company's view or as investment advice. If you find an error, or a company has newer figures, please tell me and I will correct it in the next version."),
 
 );
 // ---------- References

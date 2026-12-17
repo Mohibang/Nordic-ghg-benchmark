@@ -77,7 +77,7 @@ To rebuild: `cd lca && python lca.py . ../charts/ && cd ../scripts && python cha
 GHG accounting (Scope 1-3) · CSRD / ESRS E1 · SBTi target assessment · ESG disclosure analysis · carbon accounting for bio-based industries · MILP optimisation (Pyomo, HiGHS) · life cycle assessment (ISO 14040/44 structure, hourly grid data, Monte Carlo) · Excel modelling · Python data visualisation
 
 ---
-*Independent analysis of public information. Not investment advice. Company names are used only to identify the reports analysed.*
+**Disclaimer:** I did this study on my own. It is not affiliated with or endorsed by any of the companies named in it. All figures come from public reports and web pages available in December 2026, and the provenance log shows where each one comes from. The scorecard and the Neste model are my own assessment, and the model rests largely on my own estimates, so neither should be read as a company's view or as investment advice. If you find an error, or a company has newer figures, please open an issue or tell me and I will correct it.
 
 ## Licence
 
