@@ -1681,10 +1681,10 @@
  },
  {
   "where": "App. A, Excel",
-  "item": "Ørsted 8.9 GW renewable capacity under construction end-2025",
+  "item": "Ørsted 8.9 GW of decided (FID'ed) renewable capacity end-2025; 8.1 GW offshore under construction",
   "value": "8.9 GW",
   "source": "Ørsted AR2025",
-  "page": "",
+  "page": "p32, p7",
   "status": "Verified"
  },
  {
@@ -1870,5 +1870,117 @@
   "source": "Stora Enso AR2025",
   "page": "p100",
   "status": "Verified"
+ },
+ {
+  "where": "Report 3.4, 3.5, Figure 4, A.2",
+  "item": "Fortum: Scope 1 and 2 per MWh of electricity and heat generated, 2023 base 0.024 t, 2025 0.019 t, change -18%; target -85% by 2030",
+  "value": "-18% vs -85%",
+  "source": "Fortum Financials 2025",
+  "page": "p56, p62",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.5",
+  "item": "Fortum: 2028 specific-emission targets met",
+  "value": "text",
+  "source": "Fortum Financials 2025",
+  "page": "p56",
+  "status": "Verified"
+ },
+ {
+  "where": "Report abstract, 3.4, Table 5, deck, README",
+  "item": "SBTi has paused validation of fossil fuel sector targets; category 1 covers direct involvement in oil production incl. refining and marketing pure players, irrespective of revenue share; applied to Neste is author's reading",
+  "value": "text",
+  "source": "SBTi oil and gas sector page",
+  "page": "web",
+  "status": "Verified on web page; Neste reading is author's judgement"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Neste: finances do not allow further major investment beyond the Rotterdam expansion for now",
+  "value": "text",
+  "source": "Neste press release / AR2025",
+  "page": "web",
+  "status": "Company statement"
+ },
+ {
+  "where": "Report 4.1",
+  "item": "Neste: no site-level emissions found in the 2025 report or data package",
+  "value": "n/a",
+  "source": "Neste AR2025; Neste data package 2025",
+  "page": "",
+  "status": "Author's search (absence)"
+ },
+ {
+  "where": "Report 3.5, App. A",
+  "item": "UPM: CH4 and N2O stated as not material; inventory is fossil CO2",
+  "value": "text",
+  "source": "UPM AR2025",
+  "page": "p84",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.5, App. A",
+  "item": "Stora Enso: targets follow a different consolidation principle; not reconciled with the inventory",
+  "value": "text",
+  "source": "Stora Enso AR2025",
+  "page": "p99",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.5, App. A",
+  "item": "Stora Enso: Scope 3 rose 2% in 2025, linked to higher production",
+  "value": "+2%",
+  "source": "Stora Enso AR2025",
+  "page": "p95",
+  "status": "Verified"
+ },
+ {
+  "where": "Report exec summary, 3.2",
+  "item": "Stora Enso: Scope 1 and 2 cut from fuel switches",
+  "value": "text",
+  "source": "Stora Enso AR2025",
+  "page": "p95",
+  "status": "Verified"
+ },
+ {
+  "where": "App. A",
+  "item": "Vattenfall: replacing fossil gas with biogas and/or hydrogen in gas power plants",
+  "value": "text",
+  "source": "Vattenfall A&S Report 2025",
+  "page": "p89",
+  "status": "Verified"
+ },
+ {
+  "where": "App. A",
+  "item": "Equinor: ambition to be a net-zero energy company by 2050 incl. Scope 3 cat 11",
+  "value": "text",
+  "source": "Equinor AR2025",
+  "page": "p12",
+  "status": "Verified"
+ },
+ {
+  "where": "Report 3.5, 3.6",
+  "item": "Statkraft: no absolute targets; transition plan; Scope 1 1.18 Mt in 2025",
+  "value": "1.18",
+  "source": "Statkraft AR2025",
+  "page": "p74, p79",
+  "status": "Verified on E1 table page"
+ },
+ {
+  "where": "Report 5",
+  "item": "Six of nine have a target covering at least part of Scope 3 (Fortum, Vattenfall, Ørsted, UPM, Stora Enso, SSAB)",
+  "value": "6",
+  "source": "Company reports (Table 4)",
+  "page": "",
+  "status": "Author's count from sources"
+ },
+ {
+  "where": "Report 3.5",
+  "item": "Neste: Scope 3 cut 24% (2024) and 12% (2025) vs 2020 base; 2030 level reached in 2024",
+  "value": "24%, 12%",
+  "source": "Neste AR2025",
+  "page": "p107, p112",
+  "status": "Verified; on-track score is author's judgement"
  }
 ]

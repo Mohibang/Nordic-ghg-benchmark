@@ -51,7 +51,7 @@
     "near": "Scope 1-2: -24% by 2030, -50% by 2035, -80% by 2040 vs 2019 (revised Dec 2025; replaced -50% by 2030 and carbon-neutral production by 2035)",
     "s3": "Use-phase emission intensity of sold products -50% by 2040 vs 2020",
     "base": "2019 (S1-2), 2020 (S3)",
-    "sbti": "Not eligible: as a crude oil refiner Neste falls under the SBTi oil and gas exclusion",
+    "sbti": "Not eligible as I read the SBTi fossil fuel policy, because Neste still refines crude oil",
     "re": "Renewable sources were 15% of total energy consumption in 2025 (20% in 2024); no RE100-type target found",
     "progress": "Scope 1-2 at 3.08 Mt in 2025, -12% vs 2019; the new -24% 2030 target equals the cut already reached in 2024"
    },
@@ -156,7 +156,7 @@
     "base": "2023",
     "sbti": "Validated (near- and long-term)",
     "re": "99% of power generation from fossil-free sources in 2025",
-    "progress": "Scope 1 fell 44% in 2025 after the Suomenoja coal closure and the sale of the recycling and waste business; use of sold fossil fuels was 1.40 Mt in 2025, 47% above the 2023 base year, against a -55% target for 2033"
+    "progress": "Scope 1 and 2 per MWh 0.019 t in 2025, -18% vs 2023 against -85% by 2030; Scope 1 fell 44% in 2025 after the Suomenoja coal closure and the sale of the recycling and waste business; use of sold fossil fuels was 1.40 Mt in 2025, 47% above the 2023 base year, against a -55% target for 2033"
    },
    "levers": [
     "Coal exit (remaining 1.0 GW) by end-2027",
@@ -250,13 +250,13 @@
     "progress": "Total 23.2 Mt vs 18.2 Mt target (-56% vs 2017, target -66%); Scope 1-2 intensity 33.0 g/kWh vs 25.4 g target"
    },
    "levers": [
-    "Coal already closed in own operations; gas plants in the Netherlands to move to biogas or hydrogen",
+    "Coal already closed in own operations; gas power plants to move from fossil gas to biogas and/or hydrogen",
     "District heat: waste heat, heat pumps, biomass (100% renewable and recycled fuel in Sweden in 2025)",
     "Shift customer sales from fossil gas to fossil-free electricity and heat pumps",
     "Offshore and onshore wind (Nordlicht I and II, 1.6 GW, FID in 2025)"
    ],
    "gaps": [
-    "Scope 1 rose 3% in 2025 from more running hours at gas plants",
+    "Scope 1 rose 3% in 2025 from more running hours at existing gas plants and higher electricity use",
     "Sold fossil gas (cat 11) rose 8% and is the largest single source, at 48% of the total",
     "Several totals are published for 2025: 23.2 Mt in the ESRS E1-6 table (used here), 23.5 Mt in the Q4 report, 23.72 Mt on the targets page after a baseline update, and 25.9 Mt if gas sold to previously owned companies (2.4 Mt) is included. The 2030 target is 18.2 Mt in the annual report and 18.91 Mt on the targets page (sources: annual report p93 and p127, Q4 2025 report, targets web page)",
     "0.6 Mt of carbon credits cancelled in 2025; these are kept outside the inventory and the targets"
@@ -348,7 +348,7 @@
    },
    "levers": [
     "Coal phase-out completed; CHP converted to biomass",
-    "Offshore wind build-out (8.9 GW of renewable capacity under construction at the end of 2025)",
+    "Offshore wind build-out (8.9 GW of decided, FID'ed renewable capacity at the end of 2025)",
     "Low-emission steel and vessels with suppliers (capital goods)",
     "Unbundled RECs cover 100% of own electricity use"
    ],
@@ -513,7 +513,7 @@
     ]
    ],
    "targets": {
-    "netzero": "Net zero by 2050 'in step with society' (ambition incl. Scope 3)",
+    "netzero": "Net-zero energy company by 2050 (ambition incl. Scope 3 category 11)",
     "near": "Operated S1-2 -50% net by 2030 vs 2015; upstream CO2 6 kg/boe by 2030",
     "s3": "Net carbon intensity -5 to 15% by 2030 and -15 to 30% by 2035 vs 2019 (Annual Report 2025; 2035 range repeated in June 2026). Earlier steps: -20% (2030) and -40% (2035) until Feb 2025, then -15 to 20% and -30 to 40%",
     "base": "2015 (S1-2), 2019 (NCI)",
@@ -612,7 +612,7 @@
     "Biochemicals (Leuna) and biofuels substituting fossil products"
    ],
    "gaps": [
-    "Scope 1-2 counted as fossil CO2 only, not full CO2e (CH4/N2O excluded)",
+    "Scope 1-2 counted as fossil CO2 only, not full CO2e; UPM says CH4 and N2O are not material",
     "Upstream transport (cat 4) rose 8% in 2025 and is above its 2018 base-year level",
     "Scope 3 categories 9 and 12 excluded because of limited data and influence (p84)",
     "Forest carbon sink (-1.9 Mt) reported alongside but not netted, so it is kept separate"
@@ -696,9 +696,9 @@
     "Forest carbon sink -3.8 Mt and product storage -1.9 Mt (reported separately)"
    ],
    "gaps": [
-    "Two different Scope 1-2 numbers (1.14+0.05 in ESRS vs 1.03 in target tracking); the boundary is not explained",
+    "Two different Scope 1-2 numbers (1.14+0.05 in ESRS vs 1.03 in target tracking); Stora Enso says its targets follow a different consolidation principle but does not reconcile the two",
     "Downstream transport (cat 9) not assessed",
-    "Scope 3 rose 2% in 2025 with higher production; no intensity metric per tonne",
+    "Scope 3 rose 2% in 2025, which Stora Enso links to higher production; I found no per-tonne intensity in the E1 section",
     "Substitution and removal claims are large relative to emissions and need careful reading"
    ],
    "biogenic": null,

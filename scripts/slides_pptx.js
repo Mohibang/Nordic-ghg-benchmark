@@ -85,7 +85,7 @@ D.forEach(c => { const a = c.years["2024"], b = c.years["2025"]; const sg = v =>
   rows.push([NM(c.name), (c.name === "Equinor" ? "296.7" : tot(b).toFixed(1)), sg(pct(tot(a), tot(b))), sg(pct(a.s1 + a.s2m, b.s1 + b.s2m)), Math.round(b.s3 / tot(b) * 100) + "%", SC[c.name]]); });
 s.addTable(rows, { x: 0.6, y: 1.5, w: 12.1, colW: [2.6, 2.1, 1.9, 2.0, 1.8, 1.7], fontSize: 14, color: "000000", border: { type: "solid", pt: 0.5, color: HEX.grey },
   rowH: 0.43, align: "left", valign: "middle", objectName: "Results table" });
-source(s, "Note: totals are S1 + S2 (market) + S3; peer totals double count fuel one company sells and another burns. Equinor and Neste scored without the SBTi criterion (both fall under the oil and gas exclusion). Source: 2025 annual reports.");
+source(s, "Note: totals are S1 + S2 (market) + S3; peer totals double count fuel one company sells and another burns. Equinor and Neste scored without the SBTi criterion (SBTi has paused fossil fuel validation; my reading for Neste as a crude refiner). Source: 2025 annual reports.");
 
 // ---------- 4 operational emissions
 s = pres.addSlide({ masterName: "CONTENT", sectionTitle: "Benchmark" });
@@ -99,7 +99,7 @@ s.addChart(pres.charts.BAR, [
     valAxisMinVal: -80, valAxisMaxVal: 20, catAxisOrientation: "maxMin", catAxisLabelPos: "low", ...chartText, ...grid(), objectName: "Scope 1+2 change chart" });
 stat(s, 8.7, 1.6, 4.0, "-75%", "Ørsted ended coal-fired generation", "Orsted");
 stat(s, 8.7, 3.25, 4.0, "-15%", "UPM, mainly fossil-free purchased power", "UPM");
-stat(s, 8.7, 4.9, 4.0, "+15%", "Neste, higher refinery emissions", "Neste");
+stat(s, 8.7, 4.9, 4.0, "+15%", "Neste Scope 1 and 2; cause not broken down", "Neste");
 source(s, "Increases in grey. Source: 2025 annual reports, ESRS E1-6.");
 
 // ---------- 5 scope mix
@@ -134,8 +134,8 @@ const tg = [["Company", "SBTi near-term", "SBTi net zero", "Note"],
   ["UPM", "Validated", "None yet", "FLAG-aligned target pending"],
   ["Stora Enso", "Validated", "None (pledge 2040)", "Absolute Scope 1 to 3 targets"],
   ["Statkraft", "None", "None", "No absolute 2030 target yet"],
-  ["Equinor", "Not eligible", "Not eligible", "SBTi does not validate oil and gas"],
-  ["Neste", "Not eligible (refiner)", "Not eligible", "2030 target cut to -24%"]].map((r, i) => i === 0 ? r.map(t => ({ text: t, options: { bold: true, fill: { color: HEX.rule } } })) : r);
+  ["Equinor", "Not eligible", "Not eligible", "SBTi paused fossil fuel validation"],
+  ["Neste", "Not eligible (my reading)", "Not eligible", "2030 target cut to -24%"]].map((r, i) => i === 0 ? r.map(t => ({ text: t, options: { bold: true, fill: { color: HEX.rule } } })) : r);
 s.addTable(tg, { x: 0.6, y: 1.5, w: 8.2, colW: [1.6, 1.7, 2.0, 2.9], fontSize: 13, color: "000000", border: { type: "solid", pt: 0.5, color: HEX.grey }, rowH: 0.47, valign: "middle", objectName: "Targets table" });
 stat(s, 9.2, 1.6, 3.5, "-50% → -24%", "Neste's 2030 Scope 1 and 2 target, revised December 2025", "Neste target");
 stat(s, 9.2, 3.25, 3.5, "Twice", "Equinor lowered its net carbon intensity ambition: Feb 2025, then in its 2025 annual report", "Equinor");
@@ -208,6 +208,6 @@ txt(s, [
   { text: "How do Vattenfall's four 2025 totals (23.2 to 25.9 Mt) and two 2030 targets reconcile?", options: { bullet: true, breakLine: true } },
   { text: "Can e-fuels at Neste secure dedicated wind power and biogenic CO₂?", options: { bullet: true } }],
   { x: 5.1, y: 1.8, w: 7.3, h: 4.3, fontSize: 16, paraSpaceAfter: 10, objectName: "Questions list" });
-source(s, "Scorecard: seven criteria, 0 to 2 points each; Neste and Equinor scored without SBTi validation, which is not available to them (author's assessment). Not an overall ranking. Independent analysis of public reports, not investment advice.");
+source(s, "Scorecard: seven criteria, 0 to 2 points each; Neste and Equinor scored without SBTi validation, which the SBTi has paused for the fossil fuel sector (author's reading for Neste). Not an overall ranking. Independent analysis of public reports, not investment advice.");
 
 pres.writeFile({ fileName: OUT }).then(() => console.log("written", OUT));

@@ -29,7 +29,7 @@ for i,c in enumerate(COMPANIES): ax.text(101,i,f"{total(c['years'][2025]):.1f} M
 ax.set_xlim(0,115); ax.invert_yaxis(); ax.legend(ncol=3,frameon=False,loc="lower center",bbox_to_anchor=(.45,-.30)); ax.set_title("Scope mix 2025 (% of total) and total emissions",loc="left",fontweight="bold")
 save(f,"mix.png")
 # 4 target progress
-prog=[("Neste",12,24,"vs 2019, target 2030"),("Fortum",48,85,"per MWh vs 2023, target 2030"),("Vattenfall",70,77,"g/kWh vs 2017, target 2030"),
+prog=[("Neste",12,24,"vs 2019, target 2030"),("Fortum",18,85,"per MWh vs 2023, target 2030"),("Vattenfall",70,77,"g/kWh vs 2017, target 2030"),
       ("Ørsted",97,96,"g/kWh vs 2018, target 2030"),("Equinor",34,50,"operated vs 2015, target 2030"),("UPM",58,65,"fossil CO₂ vs 2015, target 2030"),
       ("Stora Enso",61,50,"vs 2019, target 2030"),("SSAB",5,48,"S1-3 core vs 2018, target 2033")]
 f,ax=plt.subplots(figsize=(6.4,3.3))
